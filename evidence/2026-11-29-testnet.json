@@ -1,0 +1,137 @@
+{
+  "_what": "Closed-epoch evidence written by the keeper (08-OFFCHAIN §1). Carries the tx hashes and event log that a testnet reset destroys (09-DEPLOYMENT §3), the fill index the Claims page needs for rounds older than the ~7-day RPC event window, and σ_realized with the series it was computed from so the Phase-2 clearing gate can be recomputed rather than trusted (D-67).",
+  "network": "testnet",
+  "date": "2026-11-29",
+  "epochs": [
+    {
+      "vault": "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6",
+      "round": 114,
+      "outcome": "Lapsed",
+      "openedAt": 1795915385,
+      "expiry": 1796174585,
+      "closedAt": 1795942660,
+      "txHashes": [
+        "fecaa1b074f5351f8ebba7fa5962917d03dede39c8261d3b0547e702a168fee9",
+        "7ba1ae5ca743444f0f4896270d0a6a63cc1935eb763a47248f6375075b6ffdea"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 114,
+          "strike": "1255681",
+          "expiry": 1796174585,
+          "openedAt": 1795915385,
+          "auctionEnd": 1795918085,
+          "notionalOffered": "4684841905",
+          "openTwap": "1231060",
+          "premiumStartBps": 325,
+          "premiumFloorBps": 72
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 114,
+          "notionalOffered": "4684841905",
+          "pps": "10576058",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded"
+        ],
+        "complete": false
+      }
+    },
+    {
+      "vault": "CCYAHS4DJLGNDU7GTSDUJL4ZZ2X6VZI7IPHJM2W2SNVA6RDALEALBVEA",
+      "round": 60,
+      "outcome": "Lapsed",
+      "openedAt": 1795915380,
+      "expiry": 1796174580,
+      "closedAt": 1795942655,
+      "txHashes": [
+        "df8f85136aa692008676ab065e1d2d8e1625baf210089beec643691a4023b023",
+        "5ec8d01908bc7f5c49c6da192de26d4bfdbad1c75b3e7447ee876b880bb13235"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 60,
+          "strike": "1267991",
+          "expiry": 1796174580,
+          "openedAt": 1795915380,
+          "auctionEnd": 1795918080,
+          "notionalOffered": "5362159423",
+          "openTwap": "1231060",
+          "premiumStartBps": 280,
+          "premiumFloorBps": 55
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 60,
+          "notionalOffered": "5362159423",
+          "pps": "10448758",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded"
+        ],
+        "complete": false
+      }
+    },
+    {
+      "vault": "CD7QODWTVHCRIIBK62LWPA2UEVRX7N7MX6RYIL3I3CYAU2CE462Y7K2R",
+      "round": 95,
+      "outcome": "Lapsed",
+      "openedAt": 1795915390,
+      "expiry": 1796520190,
+      "closedAt": 1795942665,
+      "txHashes": [
+        "4204ca17937e1d7f98bfb72404fcac46b16c0f3d95de8edd1c61248b61c51e09",
+        "2b7156f773a1cb292eb0c9a22133363bf0917ef665e74d2b50894f718e0c6221"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 95,
+          "strike": "1267991",
+          "expiry": 1796520190,
+          "openedAt": 1795915390,
+          "auctionEnd": 1795918090,
+          "notionalOffered": "2207781127",
+          "openTwap": "1231060",
+          "premiumStartBps": 500,
+          "premiumFloorBps": 112
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 95,
+          "notionalOffered": "2207781127",
+          "pps": "11038900",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "upgraded"
+        ],
+        "complete": false
+      }
+    }
+  ]
+}
