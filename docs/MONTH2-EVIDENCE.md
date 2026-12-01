@@ -1,0 +1,53 @@
+# Month 2 evidence
+
+Everything delivered in month 2, in one place, for a reader with no technical background. Each line
+is a link you can open; nothing here has to be taken on trust. Sprint: 23 November → 22 December
+2026. Network: Stellar testnet only, no real funds, contracts unchanged.
+
+_This page is filled in as the month goes; a line still marked **pending** has not been delivered
+yet._
+
+## 1 · Customer discovery and findings
+
+| What | Where |
+|---|---|
+| Interview script | [docs/discovery/INTERVIEW-SCRIPT.md](discovery/INTERVIEW-SCRIPT.md) |
+| Interview form (the questions participants answer) | https://forms.gle/ZH9yB7JPrt4Vx2rs9 |
+| Form responses, anonymised, with summary charts | **pending** (exported at month end) |
+| Responses received by direct message (screenshots, names removed) | **pending** |
+| Summary of each interview | [docs/discovery/interviews/](discovery/interviews/) |
+| Mainnet waitlist (linked from every page of the app) | https://forms.gle/LoGp3u3qPT2UArYa8 |
+| Waitlist export: number of sign-ups and stated sizes | **pending** (exported at month end) |
+| Participant explainer video (captioned) | **pending** |
+| Findings note, ending in continue / pivot / park | **pending** |
+| Round and buyer-edge figures behind the note | [scripts/findings-stats.ts](../scripts/findings-stats.ts), with the price data it used in [docs/discovery/data/](discovery/data/) |
+
+## 2 · Web app improvements
+
+| What | Where |
+|---|---|
+| Live app | https://antaresfinance.vercel.app/app/ |
+| Next-auction notice on every page, with a calendar reminder (alarm 15 minutes before) | the bar under the header on any page of the app |
+| Prompt to collect a waiting deposit, on every page, with a one-click button | shown to a connected wallet that has one |
+| "Remind me to collect it" calendar file after a deposit that has to wait | the deposit panel on the vault page |
+| Storage lifetime and the Extend (`restore_position`) control | [My positions](https://antaresfinance.vercel.app/app/positions/) |
+| Changes targeting the barriers found in interviews and tests | **pending** |
+| Screenshots before the changes | [docs/discovery/screenshots/before/](discovery/screenshots/before/) |
+| Screenshots after the changes | **pending** |
+| Product demo before month 2 | https://youtu.be/DZVIbPifVng |
+| Product demo after month 2 | **pending** |
+| User-test recordings (at least 5, during live auctions, before and after the changes) | **pending** |
+| Testnet bids and deposits made by participants (explorer links) | **pending** |
+| Commits that shipped the changes | `8df5c6f`, … (full list at month end) |
+
+## 3 · Reliable operation and public status
+
+| What | Where |
+|---|---|
+| Public status page: every round per vault, its outcome, and whether it was filled by our own bidder or an outside address | https://antaresfinance.vercel.app/app/status/ |
+| Our own addresses, which the status page labels "self" | [deployments/self-addresses.json](../deployments/self-addresses.json) |
+| Keeper on-time statistics | on the status page (last 24 hours), and a 24-hour measurement: **pending** |
+| Scheduler: an external timer that starts the keeper every 10 minutes | [ops/keeper-pinger/](../ops/keeper-pinger/) |
+| Alert when a round passes its expiry without being closed | [keeper/alert-delivery.ts](../keeper/alert-delivery.ts) |
+| Privacy-respecting analytics on the app and the docs (no cookies) | dashboard screenshot: **pending** |
+| Closed-round records written by the keeper | [keeper-state branch, evidence/](https://github.com/tamerrarda/Antares/tree/keeper-state/evidence) |
