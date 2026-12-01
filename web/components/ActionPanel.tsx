@@ -2,6 +2,10 @@
 
 import type { ConfigView, EpochInfo, Position } from "@antares/bindings";
 import { blocksNewDeposit, canRedeemPending, queuedExit } from "../lib/phase.ts";
+import { downloadCalendar } from "../lib/calendar.ts";
+import { instances } from "../lib/deployment.ts";
+import { collectReminders } from "../lib/reminders.ts";
+import { vaultName } from "../lib/vault-name.ts";
 import { useState } from "react";
 
 import { parseAmount } from "../lib/amount.ts";
@@ -294,16 +298,27 @@ export function ActionPanel({
       )}
       {localRefusal !== null && <Refusal text={localRefusal} />}
       {outcome?.status === "refused" && <Refusal text={outcome.refusal} signed={outcome.signed} />}
-      {outcome?.status === "sent" && (
+      {outcome?.status === "sent" && tab === "deposit" && asAmount(outcome.value) === 0n ? (
         <div className="refusal">
-          <b>
-            Done
-            {asAmount(outcome.value) === null
-              ? "."
-              : ` — ${amount(asAmount(outcome.value) ?? 0n, 3)} ${tab === "deposit" ? "shares" : "XLM"}.`}
-          </b>
-          <p>The transaction is on the chain and this page has been re-read from it.</p>
+          <b>Deposit received, and waiting for this round to end.</b>
+          <p>
+            Your XLM is in the vault but is not shares yet. When the round ends, come back once and press{" "}
+            <b>Collect as shares</b> — it does not happen by itself. Take the calendar reminder below so you
+            do not have to remember.
+          </p>
         </div>
+      ) : (
+        outcome?.status === "sent" && (
+          <div className="refusal">
+            <b>
+              Done
+              {asAmount(outcome.value) === null
+                ? "."
+                : ` — ${amount(asAmount(outcome.value) ?? 0n, 3)} ${tab === "deposit" ? "shares" : "XLM"}.`}
+            </b>
+            <p>The transaction is on the chain and this page has been re-read from it.</p>
+          </div>
+        )
       )}
 
       {/*
@@ -322,6 +337,23 @@ export function ActionPanel({
               : "It becomes collectable when the current round ends. It does not turn into shares by " +
                 "itself: you collect it, or your next deposit collects it for you."}
           </p>
+          {!canRedeem && collectReminders("", "", epoch).length > 0 && (
+            <button
+              type="button"
+              style={{ marginRight: 8 }}
+              onClick={() => {
+                const inst = instances().find((i) => i.tokenSuffix === suffix);
+                const name =
+                  inst === undefined ? "Antares" : vaultName(inst.epochDuration, inst.strikeBpsOtm);
+                downloadCalendar(
+                  `antares-collect-round-${epoch.round}.ics`,
+                  collectReminders(inst?.vaultId ?? suffix, name, epoch),
+                );
+              }}
+            >
+              Remind me to collect it
+            </button>
+          )}
           {canRedeem && (
             <button
               type="button"

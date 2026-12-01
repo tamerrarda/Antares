@@ -220,6 +220,48 @@ nav a[aria-current] {
   font-weight: 400;
 }
 
+/* Fleet-wide notices under the testnet banner: the next auction, and a deposit waiting to be
+   collected. Quieter than the banner, because they are information rather than a warning. */
+.notice {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 8px clamp(18px, 3vw, 34px);
+  background: rgba(244, 241, 234, 0.04);
+  border-bottom: 1px solid rgba(244, 241, 234, 0.1);
+  color: var(--dim);
+  letter-spacing: 0.04em;
+}
+.notice b {
+  color: var(--ink);
+  font-weight: 400;
+}
+.notice a {
+  color: var(--ember);
+}
+.notice .linkish {
+  all: unset;
+  color: var(--ember);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.notice .linkish:focus-visible {
+  outline: 1px solid var(--ember);
+  outline-offset: 2px;
+}
+.notice-act {
+  background: rgba(255, 107, 61, 0.12);
+  border-bottom-color: rgba(255, 107, 61, 0.3);
+}
+.notice-act b {
+  color: var(--ember);
+}
+
 main {
   position: relative;
   z-index: 3;
@@ -1286,7 +1328,8 @@ footer .said b {
     padding: 6px 0;
   }
 
-  .banner {
+  .banner,
+  .notice {
     padding: 8px 16px;
     gap: 4px 14px;
   }

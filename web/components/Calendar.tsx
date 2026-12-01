@@ -2,7 +2,7 @@
 
 import type { EpochInfo } from "@antares/bindings";
 
-import { calendar } from "../lib/calendar.ts";
+import { downloadCalendar } from "../lib/calendar.ts";
 import { duration, when } from "../lib/format.ts";
 import type { FaceId } from "../lib/phase.ts";
 
@@ -37,6 +37,7 @@ export function Calendar({ epoch, face }: { epoch: EpochInfo; face: FaceId }) {
             body:
               `If round ${round} found no buyer it finalises now, and deposits and exits are instant ` +
               "from this moment. Delete this if the option sold.",
+            alarmMinutes: 0,
           },
           {
             uid: `r${round}-expiry`,
@@ -45,6 +46,7 @@ export function Calendar({ epoch, face }: { epoch: EpochInfo; face: FaceId }) {
             body:
               "If the option sold, the round expires now and anyone can close it for a bounty — " +
               "including you. Delete this if nobody bid.",
+            alarmMinutes: 0,
           },
         ]
       : [
@@ -55,14 +57,10 @@ export function Calendar({ epoch, face }: { epoch: EpochInfo; face: FaceId }) {
             body:
               "The earliest moment anyone may open the next round. It is a floor, not a deadline: the " +
               "window stays open until somebody actually opens one.",
+            alarmMinutes: 15,
           },
         ];
-    const blob = new Blob([calendar(events)], { type: "text/calendar;charset=utf-8" });
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = `antares-round-${round}.ics`;
-    a.click();
-    URL.revokeObjectURL(a.href);
+    downloadCalendar(`antares-round-${round}.ics`, events);
   }
 
   return (

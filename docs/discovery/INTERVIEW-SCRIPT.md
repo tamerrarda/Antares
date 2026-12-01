@@ -4,8 +4,10 @@ Antares sells short-dated XLM call options, written by vaults of XLM holders and
 on-chain auction. Month 1 proved the mechanism on Stellar testnet. This script is how we find out
 whether anyone wants to buy what the vaults sell, and what stops them.
 
-It runs in two forms: a written Google Form (the default) and a 20–30 minute call that follows the
-same questions. Both produce the same anonymised summary (template at the end).
+It runs in two forms. Most participants answer a short written Google Form (about two minutes)
+built from the core of this script: one question per hypothesis, mostly multiple choice. Anyone who
+offers more time gets a 20–30 minute call that follows the full script below. Both produce the same
+anonymised summary (template at the end).
 
 ## Ground rules for whoever runs it
 

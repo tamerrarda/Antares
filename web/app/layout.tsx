@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
+import { FleetNotices } from "../components/FleetNotices.tsx";
 import { SiteFooter } from "../components/SiteFooter.tsx";
 import { SiteHeader } from "../components/SiteHeader.tsx";
 import { WalletProvider } from "../components/useWallet.ts";
@@ -64,6 +65,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               <b>The project runs a reference bidder</b> — it may be the counterparty to your round.
             </span>
           </div>
+          <FleetNotices />
           <main>{children}</main>
           <SiteFooter />
         </WalletProvider>

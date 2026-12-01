@@ -17,6 +17,11 @@ export interface Reminder {
   readonly at: bigint | number;
   readonly title: string;
   readonly body: string;
+  /**
+   * Minutes before `at` that the calendar should alert. A file with no alarm is an entry nobody
+   * looks at until it has passed; the auction it points at lasts 45 minutes.
+   */
+  readonly alarmMinutes?: number;
 }
 
 /** `20260821T163700Z` — RFC 5545's UTC form, with no punctuation and no milliseconds. */
@@ -53,9 +58,28 @@ export function calendar(reminders: readonly Reminder[]): string {
       "DURATION:PT15M",
       `SUMMARY:${escapeText(r.title)}`,
       `DESCRIPTION:${escapeText(r.body)}`,
+      ...(r.alarmMinutes === undefined
+        ? []
+        : [
+            "BEGIN:VALARM",
+            "ACTION:DISPLAY",
+            `TRIGGER:-PT${Math.max(0, Math.round(r.alarmMinutes))}M`,
+            `DESCRIPTION:${escapeText(r.title)}`,
+            "END:VALARM",
+          ]),
       "END:VEVENT",
     );
   }
   out.push("END:VCALENDAR");
   return `${out.join("\r\n")}\r\n`;
+}
+
+/** Hands the reader the file. Browser only; the format above is what the tests cover. */
+export function downloadCalendar(fileName: string, reminders: readonly Reminder[]): void {
+  const blob = new Blob([calendar(reminders)], { type: "text/calendar;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = fileName;
+  a.click();
+  URL.revokeObjectURL(a.href);
 }

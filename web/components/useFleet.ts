@@ -20,7 +20,11 @@ export interface FleetRow {
  * should not blank the two that answered. So each row carries its own error and the page renders
  * around it.
  */
-export function useFleet(address: string | null): { rows: readonly FleetRow[]; loading: boolean } {
+export function useFleet(
+  address: string | null,
+  /** Bump to re-read, e.g. after a transaction changed a position. */
+  refresh = 0,
+): { rows: readonly FleetRow[]; loading: boolean } {
   const [rows, setRows] = useState<readonly FleetRow[]>([]);
   const [loading, setLoading] = useState(true);
 
@@ -54,7 +58,7 @@ export function useFleet(address: string | null): { rows: readonly FleetRow[]; l
     return () => {
       live = false;
     };
-  }, [address]);
+  }, [address, refresh]);
 
   return { rows, loading };
 }

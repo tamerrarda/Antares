@@ -1,5 +1,6 @@
 "use client";
 
+import { StorageLife } from "../../components/StorageLife.tsx";
 import { useFleet } from "../../components/useFleet.ts";
 import { useWallet } from "../../components/useWallet.ts";
 import { amount, duration, when } from "../../lib/format.ts";
@@ -200,6 +201,8 @@ export default function PositionsPage() {
           </div>
         </article>
       )}
+
+      <StorageLife rows={rows} />
     </>
   );
 }

@@ -525,7 +525,7 @@ def oracle_calls_are_recoverable():
 
 
 def landing_links_match_the_app():
-    """The landing page's three outbound links agree with `web/lib/links.ts`.
+    """The landing page's outbound links agree with `web/lib/links.ts`.
 
     The app reads them from that module; the landing page is a static file and
     cannot, so the two can drift — and a docs link that is right in one surface and
@@ -551,7 +551,7 @@ def landing_links_match_the_app():
     block = foot.group(1)
 
     out, notes = [], []
-    for name in ("DOCS", "REPO"):
+    for name in ("DOCS", "REPO", "WAITLIST"):
         url = consts.get(name)
         if not url:
             out.append(f"{rel(links)}  {name} is missing or empty; the landing page links to it")
@@ -568,6 +568,10 @@ def landing_links_match_the_app():
     disabled = 'aria-disabled="true"' in block
     if feedback and not has_link:
         out.append(f"{rel(landing)}  FEEDBACK is set but the landing page still renders it disabled")
+    elif feedback and f'href="{feedback}"' not in block:
+        out.append(f"{rel(landing)}  the feedback link does not match links.ts -> expected {feedback}")
+    elif feedback:
+        notes.append(f"FEEDBACK agrees: {feedback}")
     if not feedback:
         if has_link:
             out.append(
