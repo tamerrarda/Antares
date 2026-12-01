@@ -71,31 +71,49 @@ export function parseIndex(raw: unknown): StatusIndex {
 }
 
 export interface KeeperTiming {
-  readonly windowHours: number;
+  /** The span actually measured: the full window, or less while the record is younger than it. */
+  readonly windowSeconds: number;
+  /** True while the pass record began inside the window, so the page says "since" rather than "last 24 h". */
+  readonly partial: boolean;
   readonly passes: number;
-  /** Share of ten-minute slots in the window that saw at least one pass. */
+  /** Share of ten-minute slots in the span that saw at least one pass. */
   readonly deliveredShare: number;
-  /** Mean and worst gap between passes, counting the gaps to both edges of the window. */
+  /** Mean and worst gap between passes, counting the gaps to both edges of the span. */
   readonly meanGap: number;
   readonly worstGap: number;
   readonly lastPassAgo: number | null;
 }
 
+/** How many pass times the keeper keeps in the index (keeper/index-file.ts `PASS_HISTORY`). */
+export const PASS_HISTORY = 288;
+
+/**
+ * The record of passes started on a known day, and the keeper had been running long before. So
+ * while the record holds fewer than {@link PASS_HISTORY} entries, its first entry is where
+ * measurement began, not a pass that ended a silence: the span starts there. Without this the
+ * first day after release would report a keeper that "ran 0.7 % of the time", which it did not.
+ */
 export function keeperTiming(passes: readonly number[], now: number, windowHours = 24): KeeperTiming {
-  const start = now - windowHours * 3600;
-  const inside = passes.filter((t) => t > start && t <= now).sort((a, b) => a - b);
-  const slots = Math.round((windowHours * 3600) / SLOT_SECONDS);
-  const hit = new Set(inside.map((t) => Math.floor((t - start) / SLOT_SECONDS))).size;
+  const sorted = passes.filter((t) => t <= now).sort((a, b) => a - b);
+  const full = now - windowHours * 3600;
+  const first = sorted[0];
+  const partial = first !== undefined && sorted.length < PASS_HISTORY && first > full;
+  const start = partial ? first : full;
+  const inside = sorted.filter((t) => t >= start);
+  const windowSeconds = now - start;
+  const slots = Math.max(1, Math.ceil(windowSeconds / SLOT_SECONDS));
+  const hit = new Set(inside.map((t) => Math.min(slots - 1, Math.floor((t - start) / SLOT_SECONDS)))).size;
   const edges = [start, ...inside, now];
   const gaps = edges.slice(1).map((t, i) => t - edges[i]!);
-  const last = passes.length === 0 ? null : Math.max(...passes);
+  const last = sorted.at(-1);
   return {
-    windowHours,
+    windowSeconds,
+    partial,
     passes: inside.length,
-    deliveredShare: slots === 0 ? 0 : Math.min(1, hit / slots),
+    deliveredShare: inside.length === 0 ? 0 : Math.min(1, hit / slots),
     meanGap: gaps.reduce((a, b) => a + b, 0) / gaps.length,
     worstGap: Math.max(...gaps),
-    lastPassAgo: last === null ? null : now - last,
+    lastPassAgo: last === undefined ? null : now - last,
   };
 }
 

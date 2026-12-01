@@ -17,11 +17,22 @@ test("a pass in every ten-minute slot is 100% delivered with ten-minute gaps", (
   assert.ok(t.worstGap <= 600);
 });
 
-test("the gap to the window's edges counts, so a keeper that stopped looks stopped", () => {
-  const t = keeperTiming([NOW - DAY + 60], NOW);
-  assert.equal(t.worstGap, DAY - 60);
-  assert.equal(t.lastPassAgo, DAY - 60);
-  assert.equal(t.deliveredShare, 1 / 144);
+test("a keeper that stopped looks stopped: the gap to the window's edge counts", () => {
+  // A full record whose newest entry is a day old.
+  const passes = Array.from({ length: 288 }, (_, i) => NOW - 3 * DAY + i * 600);
+  const t = keeperTiming(passes, NOW);
+  assert.equal(t.partial, false);
+  assert.equal(t.passes, 0);
+  assert.equal(t.worstGap, DAY);
+  assert.equal(t.deliveredShare, 0);
+});
+
+test("a record younger than the window is measured from its first entry, not as a silence", () => {
+  const t = keeperTiming([NOW - 1200, NOW - 600, NOW - 30], NOW);
+  assert.equal(t.partial, true);
+  assert.equal(t.windowSeconds, 1200);
+  assert.equal(t.deliveredShare, 1);
+  assert.ok(t.worstGap <= 600);
 });
 
 test("no passes: nothing delivered, one gap the length of the window", () => {

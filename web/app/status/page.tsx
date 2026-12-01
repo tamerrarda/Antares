@@ -108,13 +108,22 @@ export default function StatusPage() {
       <article className="card">
         <h2>
           <span>Keeper on time</span>
-          <em>last {timing.windowHours} hours · asked to run every 10 minutes</em>
+          <em>
+            {timing.partial
+              ? `since this record began ${duration(timing.windowSeconds) ?? "just now"} ago`
+              : "last 24 hours"}{" "}
+            · asked to run every 10 minutes
+          </em>
         </h2>
         <div className="stats">
           <div>
             <span className="k">Slots run</span>
             <span className="val">{pct(timing.deliveredShare)}</span>
-            <span className="cap">{timing.passes} passes in 144 ten-minute slots</span>
+            <span className="cap">
+              {timing.passes} pass{timing.passes === 1 ? "" : "es"} in{" "}
+              {Math.max(1, Math.ceil(timing.windowSeconds / 600))} ten-minute slot
+              {Math.ceil(timing.windowSeconds / 600) > 1 ? "s" : ""}
+            </span>
           </div>
           <div>
             <span className="k">Average gap</span>
@@ -124,7 +133,7 @@ export default function StatusPage() {
           <div>
             <span className="k">Longest gap</span>
             <span className="val">{duration(timing.worstGap) ?? "—"}</span>
-            <span className="cap">including the edges of the window</span>
+            <span className="cap">including the edges of the span</span>
           </div>
           <div>
             <span className="k">Last pass</span>
