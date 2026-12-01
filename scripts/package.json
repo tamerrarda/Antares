@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Operational scripts. DEV3 owns this package; verify-environment.ts is DEV2's (DEV-PROTOCOL §3).",
+  "description": "Operational scripts. DEV3 owns this package; verify-environment.ts is DEV2's (DEV-PROTOCOL \u00a73).",
   "scripts": {
     "verify-environment": "node --experimental-strip-types verify-environment.ts",
     "typecheck": "tsc --noEmit -p tsconfig.json",
@@ -11,7 +11,8 @@
     "test": "node --experimental-strip-types --test test/*.test.ts",
     "check-params": "node --experimental-strip-types check-params.ts",
     "deploy": "node --experimental-strip-types deploy.ts",
-    "keeper-ontime": "node --experimental-strip-types keeper-ontime.ts"
+    "keeper-ontime": "node --experimental-strip-types keeper-ontime.ts",
+    "findings-stats": "node --experimental-strip-types findings-stats.ts"
   },
   "dependencies": {
     "@antares/common": "workspace:*",
