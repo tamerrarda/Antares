@@ -23,6 +23,7 @@ import { Keypair, rpc } from "@stellar/stellar-sdk";
 
 import { makeChannel } from "./alert-delivery.ts";
 import { fileStore } from "./archive.ts";
+import { readSelfAddresses, writeIndex } from "./index-file.ts";
 import { makeArchivist } from "./archivist.ts";
 import { rpcSource } from "./rpc-source.ts";
 import { archivePass, loop, type Sink } from "./runner.ts";
@@ -90,6 +91,18 @@ async function main(): Promise<void> {
     network,
   });
 
+  // The browser-readable index beside the dated files. Rebuilt after every pass and never allowed
+  // to fail one: it is derived, and the next pass rebuilds it.
+  const refreshIndex = () => {
+    try {
+      const selfPath = process.env["SELF_ADDRESSES"]?.trim() || "deployments/self-addresses.json";
+      const n = writeIndex(evidenceRoot, network, readSelfAddresses(selfPath), Math.floor(Date.now() / 1000));
+      console.log(`keeper: index rebuilt, ${n} round(s)`);
+    } catch (error) {
+      console.log(`keeper: index not rebuilt (${error instanceof Error ? error.message : String(error)})`);
+    }
+  };
+
   console.log(`keeper: archiving to ${evidenceRoot}/ — a round not watched from its opening is not written`);
 
   if (signer === null) {
@@ -102,6 +115,7 @@ async function main(): Promise<void> {
     );
     console.log(`keeper: --archive-only over ${readers.length} vault(s); nothing will be signed`);
     await archivePass(readers, sink, archivist);
+    refreshIndex();
     await channel.flush();
     console.log("keeper: archive pass complete");
     return;
@@ -127,6 +141,7 @@ async function main(): Promise<void> {
         return true;
       },
     });
+    refreshIndex();
     await channel.flush();
     console.log("keeper: one pass complete");
     return;

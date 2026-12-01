@@ -20,7 +20,10 @@ const streak: Alert = { kind: "failure_streak", vault: V, message: "3 failures" 
 
 test("only the two loss-shaped kinds are delivered", () => {
   const { send } = due([expiry, runway, streak], {}, NOW);
-  assert.deepEqual(send.map((a) => a.kind), ["expiry_passed_still_active", "feed_runway_low"]);
+  assert.deepEqual(
+    send.map((a) => a.kind),
+    ["expiry_passed_still_active", "feed_runway_low"],
+  );
   assert.equal(RESEND_AFTER.failure_streak, undefined);
 });
 
@@ -64,14 +67,26 @@ test("flush waits for the send, and the ledger carries the cadence to the next r
     sent.push(r);
   };
 
-  const run1 = makeChannel({ url: "https://ntfy.sh/t", ledgerPath, now: () => NOW, post: slowPost, log: () => {} });
+  const run1 = makeChannel({
+    url: "https://ntfy.sh/t",
+    ledgerPath,
+    now: () => NOW,
+    post: slowPost,
+    log: () => {},
+  });
   run1.emit(runway);
   await run1.flush();
   assert.equal(sent.length, 1, "flush must not return before the send completes");
   const saved = JSON.parse(await readFile(ledgerPath, "utf8")) as Record<string, number>;
   assert.equal(saved[`feed_runway_low:${V}`], NOW);
 
-  const run2 = makeChannel({ url: "https://ntfy.sh/t", ledgerPath, now: () => NOW + 600, post: slowPost, log: () => {} });
+  const run2 = makeChannel({
+    url: "https://ntfy.sh/t",
+    ledgerPath,
+    now: () => NOW + 600,
+    post: slowPost,
+    log: () => {},
+  });
   run2.emit(runway);
   await run2.flush();
   assert.equal(sent.length, 1, "the next one-shot run reads the ledger and holds the repeat");
@@ -85,7 +100,13 @@ test("a failed send is not recorded, so the next pass retries it", async () => {
     attempts++;
     throw new Error("HTTP 503");
   };
-  const ch = makeChannel({ url: "https://ntfy.sh/t", ledgerPath, now: () => NOW, post: failing, log: () => {} });
+  const ch = makeChannel({
+    url: "https://ntfy.sh/t",
+    ledgerPath,
+    now: () => NOW,
+    post: failing,
+    log: () => {},
+  });
   ch.emit(expiry);
   await ch.flush();
 
@@ -93,7 +114,13 @@ test("a failed send is not recorded, so the next pass retries it", async () => {
   const ok = async () => {
     delivered++;
   };
-  const retry = makeChannel({ url: "https://ntfy.sh/t", ledgerPath, now: () => NOW + 600, post: ok, log: () => {} });
+  const retry = makeChannel({
+    url: "https://ntfy.sh/t",
+    ledgerPath,
+    now: () => NOW + 600,
+    post: ok,
+    log: () => {},
+  });
   retry.emit(expiry);
   await retry.flush();
   assert.equal(attempts, 1);

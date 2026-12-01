@@ -2,7 +2,7 @@ import Link from "next/link";
 
 import { deployment, instances } from "../lib/deployment.ts";
 import { vaultName } from "../lib/vault-name.ts";
-import { DOCS, FEEDBACK, REPO as REPO_ROOT } from "../lib/links.ts";
+import { DOCS, FEEDBACK, REPO as REPO_ROOT, WAITLIST } from "../lib/links.ts";
 
 /**
  * The repository the contract, the keeper and this interface all live in.
@@ -55,6 +55,9 @@ export function SiteFooter() {
             <li>
               <Link href="/rounds/">Round history</Link>
             </li>
+            <li>
+              <Link href="/status/">Keeper status and who bought</Link>
+            </li>
             {vaults.map((v) => (
               <li key={v.tokenSuffix}>
                 <a href={explorer(v.vaultId)} target="_blank" rel="noreferrer">
@@ -94,9 +97,8 @@ export function SiteFooter() {
         </div>
       </div>
 
-      {/* The three destinations outside this app, on one line under everything else. Feedback has
-          no form yet: rather than a `#` that looks like a destination and does nothing, it renders
-          as a disabled control that says why, and becomes a link the moment `FEEDBACK` is set. */}
+      {/* The destinations outside this app, on one line under everything else. An empty form URL
+          renders as a disabled control rather than a `#` that looks like a destination. */}
       <div className="foot-bar">
         <a href={DOCS} target="_blank" rel="noreferrer">
           Docs ↗
@@ -113,6 +115,11 @@ export function SiteFooter() {
             Feedback
           </span>
         )}
+        {WAITLIST ? (
+          <a href={WAITLIST} target="_blank" rel="noreferrer">
+            Mainnet waitlist ↗
+          </a>
+        ) : null}
       </div>
     </footer>
   );

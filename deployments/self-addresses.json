@@ -1,0 +1,22 @@
+{
+  "_what": "Accounts the project itself controls on testnet. A fill from one of these is our own test, not demand, and the public status page labels it 'self'. Anyone can check a label: every fill on that page links to its transaction.",
+  "network": "testnet",
+  "addresses": [
+    {
+      "address": "GDG6YRFJVVS6C6P2SUNIPBPFO3EJMRFEHY6RKVPPU7Y4PK47LJOG4JID",
+      "role": "test bidder"
+    },
+    {
+      "address": "GCTFTPSKIEAVSLVLYPPWKDPPXPD6TWZB7AP3GTFWSK4TXHUWUUU7HDGH",
+      "role": "walkthrough bidder (September 2026)"
+    },
+    {
+      "address": "GBEBVL3GJJIBSYJSRDVPZJH3P2JKRAMKKCNXC4JQR6AODTLI37WLUS6B",
+      "role": "keeper signer"
+    },
+    {
+      "address": "GDFPSLESDEPR2XSNASBK3464NLB7HYG6IS2SX2TYCJK7KUPIEWFEKBQQ",
+      "role": "deployer"
+    }
+  ]
+}
