@@ -21,7 +21,7 @@
 
 import { Keypair, rpc } from "@stellar/stellar-sdk";
 
-import type { Alert } from "./decide.ts";
+import { makeChannel } from "./alert-delivery.ts";
 import { fileStore } from "./archive.ts";
 import { makeArchivist } from "./archivist.ts";
 import { rpcSource } from "./rpc-source.ts";
@@ -35,30 +35,6 @@ function need(name: string): string {
     process.exit(2);
   }
   return v;
-}
-
-/**
- * The alert channel, deliberately a stub with a real shape.
- *
- * 08-OFFCHAIN §1 says "webhook (generic; wire to whatever later)". What matters now is that alerts
- * leave the process by a path that is not `console.log` buried among the debug lines — a channel
- * that is technically present and practically unread is the one that misses the fourth thing
- * (07-SECURITY §6).
- */
-function alertChannel(): (alert: Alert) => void {
-  const url = process.env["ALERT_WEBHOOK"]?.trim();
-  return (alert: Alert) => {
-    console.error(`ALERT [${alert.kind}] ${alert.vault}: ${alert.message}`);
-    if (url !== undefined) {
-      void fetch(url, {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify(alert),
-      }).catch((e: unknown) => {
-        console.error(`alert delivery failed: ${e instanceof Error ? e.message : String(e)}`);
-      });
-    }
-  };
 }
 
 async function main(): Promise<void> {
@@ -79,14 +55,20 @@ async function main(): Promise<void> {
   const signer = archiveOnly ? null : Keypair.fromSecret(need("KEEPER_SECRET"));
 
   const server = new rpc.Server(rpcUrl);
-  const emit = alertChannel();
+  // Delivery rules live in `alert-delivery.ts`: two kinds only, a resend cadence, and awaited
+  // before a one-shot run exits. The ledger sits beside the evidence so `keeper-state` carries it
+  // from one `--once` run to the next.
+  const channel = makeChannel({
+    url: process.env["ALERT_WEBHOOK"],
+    ledgerPath: `${process.env["EVIDENCE_ROOT"]?.trim() ?? "evidence"}/.working/alerts.json`,
+  });
   const sink: Sink = {
     debug: (m, f) => {
       if (process.env["LOG_LEVEL"] === "debug") console.log(`debug ${m}`, f ?? "");
     },
     info: (m, f) => console.log(`info  ${m}`, f ?? ""),
     warn: (m, f) => console.warn(`warn  ${m}`, f ?? ""),
-    alert: emit,
+    alert: (a) => channel.emit(a),
   };
 
   const vaults =
@@ -120,6 +102,7 @@ async function main(): Promise<void> {
     );
     console.log(`keeper: --archive-only over ${readers.length} vault(s); nothing will be signed`);
     await archivePass(readers, sink, archivist);
+    await channel.flush();
     console.log("keeper: archive pass complete");
     return;
   }
@@ -144,6 +127,7 @@ async function main(): Promise<void> {
         return true;
       },
     });
+    await channel.flush();
     console.log("keeper: one pass complete");
     return;
   }

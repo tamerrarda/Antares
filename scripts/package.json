@@ -10,7 +10,8 @@
     "build": "echo \"(nothing to build)\"",
     "test": "node --experimental-strip-types --test test/*.test.ts",
     "check-params": "node --experimental-strip-types check-params.ts",
-    "deploy": "node --experimental-strip-types deploy.ts"
+    "deploy": "node --experimental-strip-types deploy.ts",
+    "keeper-ontime": "node --experimental-strip-types keeper-ontime.ts"
   },
   "dependencies": {
     "@antares/common": "workspace:*",

@@ -72,7 +72,11 @@ async function main() {
   const links = [
     ...[...html.matchAll(/(?:src|href)="([^"]+)"/g)].map((m) => m[1]),
     ...[...html.matchAll(/url\(\s*["']?([^"')]+)["']?\s*\)/g)].map((m) => m[1]),
-  ].filter((h) => !/^(https?:|mailto:|#|data:)/.test(h));
+  ]
+    .filter((h) => !/^(https?:|mailto:|#|data:)/.test(h))
+    // `/_vercel/` is served by the platform, not by this tree (Web Analytics' script). Exempted by
+    // name, the one prefix that is, so the check stays blind to nothing else.
+    .filter((h) => !h.startsWith("/_vercel/"));
 
   const broken = [];
   for (const link of new Set(links)) {

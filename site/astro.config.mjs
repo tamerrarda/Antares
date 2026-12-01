@@ -55,6 +55,9 @@ export default defineConfig({
       head: [
         { tag: "link", attrs: { rel: "icon", href: "/antares-mark-48.webp", type: "image/webp" } },
         { tag: "link", attrs: { rel: "apple-touch-icon", href: "/antares-mark-192.webp" } },
+        // Vercel Web Analytics: cookieless page views, no package. The path is served by Vercel
+        // at the domain root once Analytics is enabled on the project; elsewhere it 404s harmlessly.
+        { tag: "script", attrs: { src: "/_vercel/insights/script.js", defer: true } },
       ],
       customCss: ["./src/styles/antares.css"],
       pagination: true,

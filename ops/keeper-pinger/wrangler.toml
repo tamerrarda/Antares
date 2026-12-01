@@ -1,0 +1,11 @@
+name = "antares-keeper-pinger"
+main = "src/index.js"
+compatibility_date = "2025-11-01"
+
+# No URL. The Worker is only ever started by its cron trigger.
+workers_dev = false
+
+[triggers]
+crons = ["*/10 * * * *"]
+
+# Secret, set with `npx wrangler secret put GITHUB_TOKEN`. Never in this file.

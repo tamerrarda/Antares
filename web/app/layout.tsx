@@ -42,6 +42,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
+      <head>
+        {/* Vercel Web Analytics: cookieless page views, no package. Root-absolute on purpose — the
+            path is served by Vercel at the domain root, outside `basePath`. */}
+        <script defer src="/_vercel/insights/script.js" />
+      </head>
       <body>
         {/* One wallet state for the whole page: the header and the action panel are two readers of
             the same fact, and giving each its own hook meant connecting in one never reached the other. */}
