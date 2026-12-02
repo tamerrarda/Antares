@@ -1,5 +1,5 @@
 {
-  "cursor": "0025928184990007295-4294967295",
+  "cursor": "0025928704681050111-4294967295",
   "rounds": {
     "2": [
       {
@@ -50,24 +50,30 @@
         },
         "txHash": "201c73af5c21fc38050cf8439e2028303b00762e474ea60355173164b6c70bbe",
         "ledger": 5418487
-      }
-    ],
-    "64": [
+      },
       {
         "event": {
-          "name": "epoch_opened",
-          "round": 64,
-          "strike": "1266644",
-          "expiry": 1796464241,
-          "openedAt": 1796205041,
-          "auctionEnd": 1796207741,
-          "notionalOffered": "5362159423",
-          "openTwap": "1229752",
-          "premiumStartBps": 280,
-          "premiumFloorBps": 55
+          "name": "pending_redeemed",
+          "user": "GCQCMGKMSAZHSRDWLNXRVWUFS6GV3EAWFAONCU5YCIRDS6KLXUZU7PRI",
+          "round": 2,
+          "amount": "29990000000",
+          "shares": "28701975871",
+          "pps": "10448758"
         },
-        "txHash": "1b8f1b369cdceb6dfade6b2b9f42488f7e5b474f1adfb63ca5f948cdf073f150",
-        "ledger": 6036279
+        "txHash": "55b68e8415ef1f69c43f01f340341818c63e4fdd71ce03ccfd7b2c4a3fe6bdb1",
+        "ledger": 6036957
+      },
+      {
+        "event": {
+          "name": "pending_redeemed",
+          "user": "GC2XHPQNAJXTLWZUEWIUTMRFJIVDAY2YIWJ2QRRXYSXMQWE6F6WQR35C",
+          "round": 2,
+          "amount": "87220000000",
+          "shares": "83474035861",
+          "pps": "10448758"
+        },
+        "txHash": "d51182cbb52f5eb75985097eb3886509eaeabab0de26151e2851aff122b994c1",
+        "ledger": 6036992
       }
     ]
   },

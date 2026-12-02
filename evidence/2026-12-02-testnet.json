@@ -1,0 +1,165 @@
+{
+  "_what": "Closed-epoch evidence written by the keeper (08-OFFCHAIN §1). Carries the tx hashes and event log that a testnet reset destroys (09-DEPLOYMENT §3), the fill index the Claims page needs for rounds older than the ~7-day RPC event window, and σ_realized with the series it was computed from so the Phase-2 clearing gate can be recomputed rather than trusted (D-67).",
+  "network": "testnet",
+  "date": "2026-12-02",
+  "epochs": [
+    {
+      "vault": "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6",
+      "round": 117,
+      "outcome": "Lapsed",
+      "openedAt": 1796205046,
+      "expiry": 1796464246,
+      "closedAt": 1796208031,
+      "txHashes": [
+        "bc3ad8eb0105fcd392fbf668e2d435a65339d3a5df45bc795a4bd69a17ae9996",
+        "0ea646aab1e68768bb4e0e69932b0e41f00d45be42d0c41471dd81efba22dc37",
+        "db510e74e66dac51a84b16b41371c6b17d28fa28f315dfca29e1a77ad3330b0c"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 117,
+          "strike": "1254347",
+          "expiry": 1796464246,
+          "openedAt": 1796205046,
+          "auctionEnd": 1796207746,
+          "notionalOffered": "4684841905",
+          "openTwap": "1229752",
+          "premiumStartBps": 325,
+          "premiumFloorBps": 72
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 117,
+          "notionalOffered": "4684841905",
+          "pps": "10576058",
+          "wclaims": "0"
+        },
+        {
+          "name": "deposited",
+          "user": "GCQCMGKMSAZHSRDWLNXRVWUFS6GV3EAWFAONCU5YCIRDS6KLXUZU7PRI",
+          "round": 117,
+          "amount": "3050000000",
+          "sharesMinted": "2883872232",
+          "instant": true
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded"
+        ],
+        "complete": false
+      }
+    },
+    {
+      "vault": "CCYAHS4DJLGNDU7GTSDUJL4ZZ2X6VZI7IPHJM2W2SNVA6RDALEALBVEA",
+      "round": 64,
+      "outcome": "Lapsed",
+      "openedAt": 1796205041,
+      "expiry": 1796464241,
+      "closedAt": 1796208026,
+      "txHashes": [
+        "1b8f1b369cdceb6dfade6b2b9f42488f7e5b474f1adfb63ca5f948cdf073f150",
+        "04cb035356f5eeb5bdbe8b880bf744c8718a6fcd279d8d840f2401c05a2548d1",
+        "77c680797192cc4a1b6fc698c619834798ab02107f85842063da63a0fc02945d"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 64,
+          "strike": "1266644",
+          "expiry": 1796464241,
+          "openedAt": 1796205041,
+          "auctionEnd": 1796207741,
+          "notionalOffered": "5362159423",
+          "openTwap": "1229752",
+          "premiumStartBps": 280,
+          "premiumFloorBps": 55
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 64,
+          "notionalOffered": "5362159423",
+          "pps": "10448758",
+          "wclaims": "0"
+        },
+        {
+          "name": "deposited",
+          "user": "GCQCMGKMSAZHSRDWLNXRVWUFS6GV3EAWFAONCU5YCIRDS6KLXUZU7PRI",
+          "round": 64,
+          "amount": "10970000000",
+          "sharesMinted": "10498855462",
+          "instant": true
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded"
+        ],
+        "complete": false
+      }
+    },
+    {
+      "vault": "CD7QODWTVHCRIIBK62LWPA2UEVRX7N7MX6RYIL3I3CYAU2CE462Y7K2R",
+      "round": 98,
+      "outcome": "Lapsed",
+      "openedAt": 1796205051,
+      "expiry": 1796809851,
+      "closedAt": 1796208036,
+      "txHashes": [
+        "604111f25b387954d5b219061eb713603cec7bd2e0c4a1c9572eef273c6bd5d1",
+        "5b1404af8256b7897302b0cdc6fe48f99a03e16db8d5471b82149c62aa476c23",
+        "4b4e19e693e6a6b37684e8e0bf5816fc0f878f4a9b30aa8e74cd94f04962b255"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 98,
+          "strike": "1266644",
+          "expiry": 1796809851,
+          "openedAt": 1796205051,
+          "auctionEnd": 1796207751,
+          "notionalOffered": "2207781127",
+          "openTwap": "1229752",
+          "premiumStartBps": 500,
+          "premiumFloorBps": 112
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 98,
+          "notionalOffered": "2207781127",
+          "pps": "11038900",
+          "wclaims": "0"
+        },
+        {
+          "name": "deposited",
+          "user": "GCQCMGKMSAZHSRDWLNXRVWUFS6GV3EAWFAONCU5YCIRDS6KLXUZU7PRI",
+          "round": 98,
+          "amount": "19050000000",
+          "sharesMinted": "17257154245",
+          "instant": true
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "upgraded",
+          "mint"
+        ],
+        "complete": false
+      }
+    }
+  ]
+}
