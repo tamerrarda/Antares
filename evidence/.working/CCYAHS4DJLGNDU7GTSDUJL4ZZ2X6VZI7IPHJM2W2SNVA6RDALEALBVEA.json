@@ -1,5 +1,5 @@
 {
-  "cursor": "0025998278856278015-4294967295",
+  "cursor": "0025998798547320831-4294967295",
   "rounds": {
     "2": [
       {
@@ -362,6 +362,7 @@
   "skipped": [
     "mint",
     "burn",
-    "upgraded"
+    "upgraded",
+    "position_restored"
   ]
 }

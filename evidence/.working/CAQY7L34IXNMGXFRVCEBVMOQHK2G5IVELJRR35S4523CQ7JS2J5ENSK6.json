@@ -1,5 +1,5 @@
 {
-  "cursor": "0025998278856278015-4294967295",
+  "cursor": "0025998798547320831-4294967295",
   "rounds": {
     "1": [
       {
@@ -56,6 +56,18 @@
         },
         "txHash": "614c28abc35a4e94a2527f42e53a72ba7ca74618fef2d4706f0f4c6ad7862f4a",
         "ledger": 5404167
+      }
+    ],
+    "63": [
+      {
+        "event": {
+          "name": "deposit_cancelled",
+          "user": "GDG6YRFJVVS6C6P2SUNIPBPFO3EJMRFEHY6RKVPPU7Y4PK47LJOG4JID",
+          "round": 63,
+          "amount": "30000000000"
+        },
+        "txHash": "c93f8c905d8f0c99d1875e4f515a89d144cdfcbd83d49bb4c563941844407f51",
+        "ledger": 6053294
       }
     ],
     "117": [
