@@ -1,9 +1,8 @@
 {
   "_what": "One row per closed round, derived from the dated evidence files beside it and rebuilt on every keeper pass. Fills are labelled self or outside against deployments/self-addresses.json on main; every row carries its transaction hashes so the label can be checked on an explorer.",
   "network": "testnet",
-  "generatedAt": 1796499029,
+  "generatedAt": 1796499074,
   "passes": [
-    1796329831,
     1796330425,
     1796331029,
     1796331630,
@@ -290,9 +289,93 @@
     1796497228,
     1796497827,
     1796498439,
-    1796499029
+    1796499029,
+    1796499074
   ],
   "rounds": [
+    {
+      "vault": "CCYAHS4DJLGNDU7GTSDUJL4ZZ2X6VZI7IPHJM2W2SNVA6RDALEALBVEA",
+      "round": 67,
+      "outcome": "Settled",
+      "openedAt": 1796238636,
+      "expiry": 1796497836,
+      "closedAt": 1796499028,
+      "closeDelay": 1192,
+      "closeTx": "4aa944063793e0516d7d67d160f46400f7e3c8c15eed925fc90b757f3367b54b",
+      "fills": [
+        {
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "who": "outside",
+          "notional": "2000000000",
+          "premium": "48200000",
+          "txHash": "0961fd6cebeb1dca2895c9797dc795bcfdc78869ba30c4620b175462c9d47bf0"
+        },
+        {
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "who": "outside",
+          "notional": "3990000000",
+          "premium": "94962000",
+          "txHash": "7679174700f375935febad39205e91099875f077263616182a1222e8a1099836"
+        },
+        {
+          "bidder": "GDG6YRFJVVS6C6P2SUNIPBPFO3EJMRFEHY6RKVPPU7Y4PK47LJOG4JID",
+          "who": "self",
+          "notional": "40000000000",
+          "premium": "940000000",
+          "txHash": "2f914fe0f428162de8cb2a663e6a25637769db6a165486f9494b711af9c9a8c1"
+        },
+        {
+          "bidder": "GC2XHPQNAJXTLWZUEWIUTMRFJIVDAY2YIWJ2QRRXYSXMQWE6F6WQR35C",
+          "who": "outside",
+          "notional": "30000000000",
+          "premium": "585000000",
+          "txHash": "5203d6cc112562a1e4a0bde78cb272cbc164531a79609e1d2b07dcc130a1ec0a"
+        },
+        {
+          "bidder": "GCYLLS6ERJ5I24PUF6WHTCA36SHATHHKMGL52HM32OZOITINZ3XADOBW",
+          "who": "outside",
+          "notional": "1000000000",
+          "premium": "17500000",
+          "txHash": "917fae14c7e861093f848dd61d1181c4fafbf9d13c14dc93b2b6958c55a60478"
+        },
+        {
+          "bidder": "GCQCMGKMSAZHSRDWLNXRVWUFS6GV3EAWFAONCU5YCIRDS6KLXUZU7PRI",
+          "who": "outside",
+          "notional": "9000000000",
+          "premium": "151200000",
+          "txHash": "71e100e1f6c0ecf5fcb044392a4f7453bef8147885f72d7cb9f3d8649c6c2088"
+        },
+        {
+          "bidder": "GBLH45U365QFEPOHD4ZNSUR4CTFTZKI4B6USMDHQVX2N5QTK5DOJ5PW6",
+          "who": "outside",
+          "notional": "2560000000",
+          "premium": "31744000",
+          "txHash": "1e8605d897f130d03ab441dd10a5fd7ba946a764fcfa7d4ea2699fe0d7bd3789"
+        },
+        {
+          "bidder": "GAY54KLZ3XXYADABRXTCCMEB2RVNDIL2M6DOMI4A6NWB7ANQDF7QEJNA",
+          "who": "outside",
+          "notional": "2480000000",
+          "premium": "30752000",
+          "txHash": "bffe3416d509684d1098ab5e23b16cc4be99ed6190b87a0f4faaf664cd456de6"
+        },
+        {
+          "bidder": "GAEGUILWBBQMZYCCIHOHV4PP3QEFTZAUJLCTO26MBS3FGNXCHCSGBZDM",
+          "who": "outside",
+          "notional": "2510000000",
+          "premium": "26606000",
+          "txHash": "9a4c18bbc02c88aa83d4d9708a987972ecd17cd5590d7a83a73a0f17e55c9c7e"
+        },
+        {
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "who": "outside",
+          "notional": "17535885423",
+          "premium": "170098088",
+          "txHash": "000521c33c8013e88222ad81758d3955f2a469107ad1124c035c28c6df9c4e0d"
+        }
+      ],
+      "complete": false
+    },
     {
       "vault": "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6",
       "round": 120,
