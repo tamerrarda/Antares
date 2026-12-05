@@ -1,0 +1,111 @@
+{
+  "_what": "Closed-epoch evidence written by the keeper (08-OFFCHAIN §1). Carries the tx hashes and event log that a testnet reset destroys (09-DEPLOYMENT §3), the fill index the Claims page needs for rounds older than the ~7-day RPC event window, and σ_realized with the series it was computed from so the Phase-2 clearing gate can be recomputed rather than trusted (D-67).",
+  "network": "testnet",
+  "date": "2026-12-05",
+  "epochs": [
+    {
+      "vault": "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6",
+      "round": 120,
+      "outcome": "Settled",
+      "openedAt": 1796238641,
+      "expiry": 1796497841,
+      "closedAt": 1796498438,
+      "txHashes": [
+        "d79f5797301fbcb0a8a5bbd426baaed989e97b2f8de26ea74d91a4db69e41e4e",
+        "bc49e4d4da73a6722b863c1c439cfd5f352969955379d5c38e0a059ced62da56",
+        "8b079202ff613ba0dc590a0816b339876eb1847dbfe5aadf6d33a4a6e8e1d131",
+        "1f1ce417e3438f23c1a602a2e1545a74edee8e03eed06e2b813f28c7e6b2b1bb",
+        "98c61a1683588b9c58622eaa278e4bae645d5205020af6c9e800ec1db87edb47"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 120,
+          "strike": "1249782",
+          "expiry": 1796497841,
+          "openedAt": 1796238641,
+          "auctionEnd": 1796241341,
+          "notionalOffered": "70004841905",
+          "openTwap": "1225277",
+          "premiumStartBps": 325,
+          "premiumFloorBps": 72
+        },
+        {
+          "name": "bid_filled",
+          "round": 120,
+          "bidder": "GDG6YRFJVVS6C6P2SUNIPBPFO3EJMRFEHY6RKVPPU7Y4PK47LJOG4JID",
+          "notional": "30000000000",
+          "premiumBps": 269,
+          "premium": "807000000",
+          "notionalSoldAfter": "30000000000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 120,
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "notional": "20000000000",
+          "premiumBps": 264,
+          "premium": "528000000",
+          "notionalSoldAfter": "50000000000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 120,
+          "bidder": "GDG6YRFJVVS6C6P2SUNIPBPFO3EJMRFEHY6RKVPPU7Y4PK47LJOG4JID",
+          "notional": "20004841905",
+          "premiumBps": 260,
+          "premium": "520125889",
+          "notionalSoldAfter": "70004841905"
+        },
+        {
+          "name": "settled",
+          "round": 120,
+          "spot": "1086284",
+          "strike": "1249782",
+          "notionalSold": "70004841905",
+          "payoutTotal": "0",
+          "premium": "1855125889",
+          "fee": "0",
+          "pps": "10855622",
+          "wclaims": "0"
+        },
+        {
+          "name": "settle_bounty",
+          "round": 120,
+          "to": "GBEBVL3GJJIBSYJSRDVPZJH3P2JKRAMKKCNXC4JQR6AODTLI37WLUS6B",
+          "amount": "4637814"
+        }
+      ],
+      "fills": [
+        {
+          "bidder": "GDG6YRFJVVS6C6P2SUNIPBPFO3EJMRFEHY6RKVPPU7Y4PK47LJOG4JID",
+          "notional": "30000000000",
+          "premium": "807000000",
+          "txHash": "bc49e4d4da73a6722b863c1c439cfd5f352969955379d5c38e0a059ced62da56"
+        },
+        {
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "notional": "20000000000",
+          "premium": "528000000",
+          "txHash": "8b079202ff613ba0dc590a0816b339876eb1847dbfe5aadf6d33a4a6e8e1d131"
+        },
+        {
+          "bidder": "GDG6YRFJVVS6C6P2SUNIPBPFO3EJMRFEHY6RKVPPU7Y4PK47LJOG4JID",
+          "notional": "20004841905",
+          "premium": "520125889",
+          "txHash": "1f1ce417e3438f23c1a602a2e1545a74edee8e03eed06e2b813f28c7e6b2b1bb"
+        }
+      ],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded"
+        ],
+        "complete": false
+      }
+    }
+  ]
+}

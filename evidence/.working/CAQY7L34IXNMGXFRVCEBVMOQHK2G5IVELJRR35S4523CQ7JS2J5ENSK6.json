@@ -1,5 +1,5 @@
 {
-  "cursor": "0026177645280493567-4294967295",
+  "cursor": "0026178156381601791-4294967295",
   "rounds": {
     "1": [
       {
@@ -94,63 +94,6 @@
         },
         "txHash": "fd6fae87f5f489e67a070eeb189e2a2b8e41211b051d1dc63adc88f35372a1a0",
         "ledger": 6037091
-      }
-    ],
-    "120": [
-      {
-        "event": {
-          "name": "epoch_opened",
-          "round": 120,
-          "strike": "1249782",
-          "expiry": 1796497841,
-          "openedAt": 1796238641,
-          "auctionEnd": 1796241341,
-          "notionalOffered": "70004841905",
-          "openTwap": "1225277",
-          "premiumStartBps": 325,
-          "premiumFloorBps": 72
-        },
-        "txHash": "d79f5797301fbcb0a8a5bbd426baaed989e97b2f8de26ea74d91a4db69e41e4e",
-        "ledger": 6042999
-      },
-      {
-        "event": {
-          "name": "bid_filled",
-          "round": 120,
-          "bidder": "GDG6YRFJVVS6C6P2SUNIPBPFO3EJMRFEHY6RKVPPU7Y4PK47LJOG4JID",
-          "notional": "30000000000",
-          "premiumBps": 269,
-          "premium": "807000000",
-          "notionalSoldAfter": "30000000000"
-        },
-        "txHash": "bc49e4d4da73a6722b863c1c439cfd5f352969955379d5c38e0a059ced62da56",
-        "ledger": 6043119
-      },
-      {
-        "event": {
-          "name": "bid_filled",
-          "round": 120,
-          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
-          "notional": "20000000000",
-          "premiumBps": 264,
-          "premium": "528000000",
-          "notionalSoldAfter": "50000000000"
-        },
-        "txHash": "8b079202ff613ba0dc590a0816b339876eb1847dbfe5aadf6d33a4a6e8e1d131",
-        "ledger": 6043130
-      },
-      {
-        "event": {
-          "name": "bid_filled",
-          "round": 120,
-          "bidder": "GDG6YRFJVVS6C6P2SUNIPBPFO3EJMRFEHY6RKVPPU7Y4PK47LJOG4JID",
-          "notional": "20004841905",
-          "premiumBps": 260,
-          "premium": "520125889",
-          "notionalSoldAfter": "70004841905"
-        },
-        "txHash": "1f1ce417e3438f23c1a602a2e1545a74edee8e03eed06e2b813f28c7e6b2b1bb",
-        "ledger": 6043138
       }
     ]
   },
