@@ -1,0 +1,51 @@
+{
+  "_what": "Closed-epoch evidence written by the keeper (08-OFFCHAIN §1). Carries the tx hashes and event log that a testnet reset destroys (09-DEPLOYMENT §3), the fill index the Claims page needs for rounds older than the ~7-day RPC event window, and σ_realized with the series it was computed from so the Phase-2 clearing gate can be recomputed rather than trusted (D-67).",
+  "network": "testnet",
+  "date": "2026-12-06",
+  "epochs": [
+    {
+      "vault": "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6",
+      "round": 121,
+      "outcome": "Lapsed",
+      "openedAt": 1796517038,
+      "expiry": 1796776238,
+      "closedAt": 1796520033,
+      "txHashes": [
+        "4a976057f57ef35116e52bdbae780514e82892d3ab9f667bec14393259cdc98a",
+        "165729631745666b863c7647a77f7725fd4bcd8d984b8352dea29d95a64982aa"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 121,
+          "strike": "1207963",
+          "expiry": 1796776238,
+          "openedAt": 1796517038,
+          "auctionEnd": 1796519738,
+          "notionalOffered": "71855329980",
+          "openTwap": "1184278",
+          "premiumStartBps": 325,
+          "premiumFloorBps": 72
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 121,
+          "notionalOffered": "71855329980",
+          "pps": "10855622",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded"
+        ],
+        "complete": false
+      }
+    }
+  ]
+}
