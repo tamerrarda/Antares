@@ -1,9 +1,8 @@
 {
   "_what": "One row per closed round, derived from the dated evidence files beside it and rebuilt on every keeper pass. Fills are labelled self or outside against deployments/self-addresses.json on main; every row carries its transaction hashes so the label can be checked on an explorer.",
   "network": "testnet",
-  "generatedAt": 1796670026,
+  "generatedAt": 1796670626,
   "passes": [
-    1796501431,
     1796502026,
     1796502635,
     1796503228,
@@ -290,7 +289,8 @@
     1796668228,
     1796668827,
     1796669425,
-    1796670026
+    1796670026,
+    1796670626
   ],
   "rounds": [
     {
