@@ -6,12 +6,13 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { Address, xdr } from "@stellar/stellar-sdk";
+import { Address, StrKey, xdr } from "@stellar/stellar-sdk";
 
 import { ledgerKeyFor, summariseLife } from "../lib/storage-life.ts";
 
-const VAULT = "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6";
-const USER = "GDG6YRFJVVS6C6P2SUNIPBPFO3EJMRFEHY6RKVPPU7Y4PK47LJOG4JID";
+// Made-up addresses: no real address may sit in code outside deployments/ (06-TEST-PLAN §8).
+const VAULT = StrKey.encodeContract(Buffer.alloc(32, 1));
+const USER = StrKey.encodeEd25519PublicKey(Buffer.alloc(32, 2));
 
 test("the key is a persistent contract-data key holding [Symbol(variant), Address(user)]", () => {
   const k = ledgerKeyFor(VAULT, USER, "PendingDeposit").contractData();

@@ -84,6 +84,11 @@ export default tseslint.config(
       // `site/`, then put `pnpm --dir site check` in the CI chain. Until both land, the docs site
       // is unchecked and this comment is the only place that says so.
       "site/**",
+
+      // The keeper pinger: one plain-JS Cloudflare Worker, deployed on its own with `wrangler` and
+      // outside every tsconfig, so type-aware linting cannot even parse it from here. Same reason as
+      // `web/scripts/**`. Prettier still formats it; it is linted by nothing else.
+      "ops/keeper-pinger/**",
     ],
   },
   js.configs.recommended,

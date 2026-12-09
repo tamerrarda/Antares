@@ -133,8 +133,12 @@ function main(): void {
   const pct = (x: number) => `${(x * 100).toFixed(1)} %`;
   console.log(`keeper on-time, ${r.windowStart} → ${r.windowEnd} (${hours} h)`);
   console.log(`  runs              ${r.runs}  ${JSON.stringify(r.byEvent)}`);
-  console.log(`  delivered share   ${pct(r.deliveredShare)}  (${r.slotsHit}/${r.slots} ten-minute slots)  ${r.passes.deliveredShare ? "PASS ≥95 %" : "FAIL <95 %"}`);
-  console.log(`  mean gap          ${formatDuration(r.meanGap)}  ${r.passes.meanGap ? "PASS ≤12 m" : "FAIL >12 m"}`);
+  console.log(
+    `  delivered share   ${pct(r.deliveredShare)}  (${r.slotsHit}/${r.slots} ten-minute slots)  ${r.passes.deliveredShare ? "PASS ≥95 %" : "FAIL <95 %"}`,
+  );
+  console.log(
+    `  mean gap          ${formatDuration(r.meanGap)}  ${r.passes.meanGap ? "PASS ≤12 m" : "FAIL >12 m"}`,
+  );
   console.log(`  worst gap         ${formatDuration(r.worstGap)}  (ending ${r.worstGapEndsAt ?? "n/a"})`);
 }
 

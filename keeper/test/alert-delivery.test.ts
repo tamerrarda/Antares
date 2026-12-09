@@ -9,11 +9,15 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
 
+import { StrKey } from "@stellar/stellar-sdk";
+
 import { due, makeChannel, requestFor, RESEND_AFTER, type Request } from "../alert-delivery.ts";
 import type { Alert } from "../decide.ts";
 
 const NOW = 1_787_000_000;
-const V = "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6";
+// Made-up contract ids: no real address may sit in code outside deployments/ (06-TEST-PLAN §8).
+const fakeContract = (n: number): string => StrKey.encodeContract(Buffer.alloc(32, n));
+const V = fakeContract(1);
 const expiry: Alert = { kind: "expiry_passed_still_active", vault: V, message: "round 9 late" };
 const runway: Alert = { kind: "feed_runway_low", vault: V, message: "feed low" };
 const streak: Alert = { kind: "failure_streak", vault: V, message: "3 failures" };
@@ -38,7 +42,7 @@ test("a repeat inside the cadence is held, and sent once the cadence passes", ()
 
 test("the cadence is per vault: one vault's alert does not hold another's", () => {
   const first = due([expiry], {}, NOW);
-  const other = { ...expiry, vault: "CD7QODWTVHCRIIBK62LWPA2UEVRX7N7MX6RYIL3I3CYAU2CE462Y7K2R" };
+  const other = { ...expiry, vault: fakeContract(2) };
   assert.equal(due([other], first.ledger, NOW + 60).send.length, 1);
 });
 

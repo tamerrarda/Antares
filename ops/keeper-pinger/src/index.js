@@ -30,20 +30,17 @@ export default {
 };
 
 async function dispatch(env) {
-  const res = await fetch(
-    `https://api.github.com/repos/${REPO}/actions/workflows/${WORKFLOW}/dispatches`,
-    {
-      method: "POST",
-      headers: {
-        accept: "application/vnd.github+json",
-        authorization: `Bearer ${env.GITHUB_TOKEN}`,
-        "x-github-api-version": "2022-11-28",
-        "user-agent": "keeper-pinger",
-        "content-type": "application/json",
-      },
-      body: JSON.stringify({ ref: REF }),
+  const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${WORKFLOW}/dispatches`, {
+    method: "POST",
+    headers: {
+      accept: "application/vnd.github+json",
+      authorization: `Bearer ${env.GITHUB_TOKEN}`,
+      "x-github-api-version": "2022-11-28",
+      "user-agent": "keeper-pinger",
+      "content-type": "application/json",
     },
-  );
+    body: JSON.stringify({ ref: REF }),
+  });
   // 204 is success. Anything else lands in the Worker's logs (`wrangler tail`), and the measured
   // on-time rate (`scripts/keeper-ontime.ts`) is what shows whether it matters.
   if (res.status !== 204) {
