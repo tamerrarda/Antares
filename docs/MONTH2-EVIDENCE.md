@@ -46,7 +46,7 @@ yet._
 |---|---|
 | Public status page: every round per vault, its outcome, and whether it was filled by our own bidder or an outside address | https://antaresfinance.vercel.app/app/status/ |
 | Our own addresses, which the status page labels "self" | [deployments/self-addresses.json](../deployments/self-addresses.json) |
-| Keeper on-time statistics | on the status page (last 24 hours), and a 24-hour measurement: **pending** |
+| Keeper on-time statistics | on the [status page](https://antaresfinance.vercel.app/app/status/) (last 24 hours). Measured 2026-12-09 13:21 UTC with [scripts/keeper-ontime.ts](../scripts/keeper-ontime.ts) from GitHub's own run log: last 24 hours 144 of 144 ten-minute slots (100 %), last 7 days 1,008 of 1,008 (100 %); mean gap 10 minutes, worst 10 minutes (target ≥ 95 % and ≤ 12 minutes) |
 | Scheduler: an external timer that starts the keeper every 10 minutes | [ops/keeper-pinger/](../ops/keeper-pinger/) |
 | Alert when a round passes its expiry without being closed | [keeper/alert-delivery.ts](../keeper/alert-delivery.ts) |
 | Privacy-respecting analytics on the app and the docs (no cookies) | dashboard screenshot: **pending** |
