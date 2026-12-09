@@ -18,7 +18,7 @@ yet._
 | Summary of each interview | [docs/discovery/interviews/](discovery/interviews/) |
 | Mainnet waitlist (linked from every page of the app) | https://forms.gle/LoGp3u3qPT2UArYa8 |
 | Waitlist export: number of sign-ups and stated sizes | **pending** (exported at month end) |
-| Participant explainer video (captioned) | **pending** |
+| Participant explainer video (captioned) | https://youtu.be/kOTdbJE6Sh8 (3 minutes, English captions uploaded, not auto-generated) |
 | Findings note, ending in continue / pivot / park | **pending** |
 | Round and buyer-edge figures behind the note | [scripts/findings-stats.ts](../scripts/findings-stats.ts), with the price data it used in [docs/discovery/data/](discovery/data/) |
 
