@@ -1,5 +1,5 @@
 {
-  "cursor": "0026625511585218559-4294967295",
+  "cursor": "0026626026981294079-4294967295",
   "rounds": {
     "1": [
       {
@@ -363,6 +363,19 @@
         },
         "txHash": "4f7c776f83044b80413c98d47e6632745755c2984602c21514d8a6fcaa20488f",
         "ledger": 6199143
+      },
+      {
+        "event": {
+          "name": "bid_filled",
+          "round": 109,
+          "bidder": "GDNOWA6EOYSA77B4MMGWDRAYZJGM5OFJEDE7KC3H4OCORYYSN732JCI3",
+          "notional": "10310000000",
+          "premiumBps": 393,
+          "premium": "405183000",
+          "notionalSoldAfter": "11780000000"
+        },
+        "txHash": "6c1205ef8c4a9a7284dd2f6a52b12cb466972eb9d14813f7b8e4e4cebaa624d7",
+        "ledger": 6199268
       }
     ]
   },
