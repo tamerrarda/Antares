@@ -1,5 +1,5 @@
 {
-  "cursor": "0026628603961671679-4294967295",
+  "cursor": "0026629127947681791-4294967295",
   "rounds": {
     "1": [
       {
@@ -579,6 +579,26 @@
         },
         "txHash": "55ff6f6050ea00984e83aa018fe952f237ca8189c7e614269b1db5f93d783bb8",
         "ledger": 6199943
+      },
+      {
+        "event": {
+          "name": "withdraw_requested",
+          "user": "GDYGT5W2KIT37FT4OEVRUWOHK4OSULJUA2S6CK7Z26KKD7FJQR5KEQNO",
+          "round": 109,
+          "shares": "3073732827"
+        },
+        "txHash": "e3f91a666ad0e3522a9cc07f4cb6c8e81e94ef1960aa71a7ee3a75790328d11c",
+        "ledger": 6199961
+      },
+      {
+        "event": {
+          "name": "withdraw_requested",
+          "user": "GBUUPYMKA2F7O2UQUEIK5Q6T4HHKNPHPE45SU6ZBCANYD53MCTLLLC2D",
+          "round": 109,
+          "shares": "1018672262"
+        },
+        "txHash": "ad03f82fbdb8d2687c1ae535f72771e5e253125356fd7e6b802fe8784058643d",
+        "ledger": 6199963
       }
     ]
   },
