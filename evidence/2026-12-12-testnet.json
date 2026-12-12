@@ -4,6 +4,110 @@
   "date": "2026-12-12",
   "epochs": [
     {
+      "vault": "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6",
+      "round": 146,
+      "outcome": "Settled",
+      "openedAt": 1796816435,
+      "expiry": 1797075635,
+      "closedAt": 1797075642,
+      "txHashes": [
+        "44fee8e7c3b87579e41bfe5b41c15538cb4ced52ff002561c7f764a18c37e2a9",
+        "fd87df1379eebd175e92837a94130a3877d3c1a40dd045c510be50e3628b4389",
+        "8bda89259158a7231afb9634c540c8d7b575065296b28a5c3887ca384a9912fb",
+        "47bbd8623c6d6db0e5a142326f6df4d80f8f4c089fe063adcbcb8c3bb80b84e6",
+        "a25002d9587cf7652bfb361c3d16a579596d7c72de687a3d9e1fa9a17c640c02"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 146,
+          "strike": "1243202",
+          "expiry": 1797075635,
+          "openedAt": 1796816435,
+          "auctionEnd": 1796819135,
+          "notionalOffered": "71855329980",
+          "openTwap": "1218826",
+          "premiumStartBps": 325,
+          "premiumFloorBps": 72
+        },
+        {
+          "name": "bid_filled",
+          "round": 146,
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "notional": "10000000000",
+          "premiumBps": 277,
+          "premium": "277000000",
+          "notionalSoldAfter": "10000000000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 146,
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "notional": "61855000000",
+          "premiumBps": 271,
+          "premium": "1676270500",
+          "notionalSoldAfter": "71855000000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 146,
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "notional": "329980",
+          "premiumBps": 188,
+          "premium": "6203",
+          "notionalSoldAfter": "71855329980"
+        },
+        {
+          "name": "settled",
+          "round": 146,
+          "spot": "1231228",
+          "strike": "1243202",
+          "notionalSold": "71855329980",
+          "payoutTotal": "0",
+          "premium": "1953276703",
+          "fee": "0",
+          "pps": "11149978",
+          "wclaims": "0"
+        },
+        {
+          "name": "settle_bounty",
+          "round": 146,
+          "to": "GBEBVL3GJJIBSYJSRDVPZJH3P2JKRAMKKCNXC4JQR6AODTLI37WLUS6B",
+          "amount": "4883191"
+        }
+      ],
+      "fills": [
+        {
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "notional": "10000000000",
+          "premium": "277000000",
+          "txHash": "fd87df1379eebd175e92837a94130a3877d3c1a40dd045c510be50e3628b4389"
+        },
+        {
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "notional": "61855000000",
+          "premium": "1676270500",
+          "txHash": "8bda89259158a7231afb9634c540c8d7b575065296b28a5c3887ca384a9912fb"
+        },
+        {
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "notional": "329980",
+          "premium": "6203",
+          "txHash": "47bbd8623c6d6db0e5a142326f6df4d80f8f4c089fe063adcbcb8c3bb80b84e6"
+        }
+      ],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded"
+        ],
+        "complete": false
+      }
+    },
+    {
       "vault": "CCYAHS4DJLGNDU7GTSDUJL4ZZ2X6VZI7IPHJM2W2SNVA6RDALEALBVEA",
       "round": 91,
       "outcome": "Lapsed",

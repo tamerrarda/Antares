@@ -1,9 +1,8 @@
 {
   "_what": "One row per closed round, derived from the dated evidence files beside it and rebuilt on every keeper pass. Fills are labelled self or outside against deployments/self-addresses.json on main; every row carries its transaction hashes so the label can be checked on an explorer.",
   "network": "testnet",
-  "generatedAt": 1797075642,
+  "generatedAt": 1797076243,
   "passes": [
-    1796904026,
     1796904630,
     1796905225,
     1796905830,
@@ -290,9 +289,44 @@
     1797073827,
     1797074432,
     1797075032,
-    1797075642
+    1797075642,
+    1797076243
   ],
   "rounds": [
+    {
+      "vault": "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6",
+      "round": 146,
+      "outcome": "Settled",
+      "openedAt": 1796816435,
+      "expiry": 1797075635,
+      "closedAt": 1797075642,
+      "closeDelay": 7,
+      "closeTx": "a25002d9587cf7652bfb361c3d16a579596d7c72de687a3d9e1fa9a17c640c02",
+      "fills": [
+        {
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "who": "outside",
+          "notional": "10000000000",
+          "premium": "277000000",
+          "txHash": "fd87df1379eebd175e92837a94130a3877d3c1a40dd045c510be50e3628b4389"
+        },
+        {
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "who": "outside",
+          "notional": "61855000000",
+          "premium": "1676270500",
+          "txHash": "8bda89259158a7231afb9634c540c8d7b575065296b28a5c3887ca384a9912fb"
+        },
+        {
+          "bidder": "GDWDVZNBJO2YOJSVMKCCMHZVQW6NQFCP74ZKVZW2FMFEY5GPUTMFBZVN",
+          "who": "outside",
+          "notional": "329980",
+          "premium": "6203",
+          "txHash": "47bbd8623c6d6db0e5a142326f6df4d80f8f4c089fe063adcbcb8c3bb80b84e6"
+        }
+      ],
+      "complete": false
+    },
     {
       "vault": "CCYAHS4DJLGNDU7GTSDUJL4ZZ2X6VZI7IPHJM2W2SNVA6RDALEALBVEA",
       "round": 93,
