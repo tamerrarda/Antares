@@ -1,5 +1,5 @@
 {
-  "cursor": "0026831158914318335-4294967295",
+  "cursor": "0026831678605361151-4294967295",
   "rounds": {
     "2": [
       {
@@ -1234,6 +1234,18 @@
         },
         "txHash": "23e144bbd3d829e11ee7afeee525e329dc2bc1247c466d57e2e2eb6da1f2d679",
         "ledger": 6246975
+      },
+      {
+        "event": {
+          "name": "deposited",
+          "user": "GCQCDVI7EVVRTG5SB7XJKNSSZLTNMOQDREJA3CKE24FF56YHKKJOZMVA",
+          "round": 109,
+          "amount": "15363717747",
+          "sharesMinted": "14205450750",
+          "instant": true
+        },
+        "txHash": "50db312e652aa92d6137d4fddbf9f5fd6182c36371e2835699b4397f0efa89e0",
+        "ledger": 6247216
       }
     ]
   },
