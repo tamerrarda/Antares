@@ -1,5 +1,5 @@
 {
-  "cursor": "0026835286377889791-4294967295",
+  "cursor": "0026835793184030719-4294967295",
   "rounds": {
     "2": [
       {
@@ -1350,6 +1350,45 @@
         },
         "txHash": "ddc91e01c33c6183336a3addc7de2bb775d580e52b9dcaedf5f6ff036eaf1582",
         "ledger": 6248059
+      },
+      {
+        "event": {
+          "name": "bid_filled",
+          "round": 110,
+          "bidder": "GAW57V3L54TBTQSIHSZBDT32P6VQQJLFVTL7MRMBBINOWOM3W3BXWBDU",
+          "notional": "14807000000",
+          "premiumBps": 104,
+          "premium": "153992800",
+          "notionalSoldAfter": "28649137600"
+        },
+        "txHash": "a19a9fea110faa69417a79f518a5369823d088eb4e35e313f013e0b165743f88",
+        "ledger": 6248140
+      },
+      {
+        "event": {
+          "name": "bid_filled",
+          "round": 110,
+          "bidder": "GACO2SJP7P3VFQCWGHLVHIN6AUWKFYF7S3JOSX274K7X3FMXZZCYFMTI",
+          "notional": "15124740000",
+          "premiumBps": 102,
+          "premium": "154272348",
+          "notionalSoldAfter": "43773877600"
+        },
+        "txHash": "49a9d1d6a2625f9a8e65336f9f4161ddad7744ac51ef00ad660bc774bfc17d57",
+        "ledger": 6248145
+      },
+      {
+        "event": {
+          "name": "bid_filled",
+          "round": 110,
+          "bidder": "GCAGHY6TBXL5XP7RS57MN2WK254NNASWRHHQZOOZ6GBQNORZDMP5UKLX",
+          "notional": "12171140000",
+          "premiumBps": 85,
+          "premium": "103454690",
+          "notionalSoldAfter": "55945017600"
+        },
+        "txHash": "56c6765eb0a405feb6941eaaea5b151786c16365c45856edf589d4215cf028f0",
+        "ledger": 6248187
       }
     ]
   },
