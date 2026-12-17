@@ -1,5 +1,5 @@
 {
-  "cursor": "0027065148732604415-4294967295",
+  "cursor": "0027065659833712639-4294967295",
   "rounds": {
     "2": [
       {
@@ -1267,6 +1267,41 @@
         },
         "txHash": "90ff9c9bacfff18eca373aa6cfb86e76698b5f15a8421b5041ee619e89872441",
         "ledger": 6247562
+      }
+    ],
+    "110": [
+      {
+        "event": {
+          "name": "withdraw_claimed",
+          "user": "GD5BZ3BISMYO3NEGAXJRMNEINJPRJPSWBK6DNRYIQQQBYQ6WQWMEMQPZ",
+          "round": 110,
+          "shares": "11402289593",
+          "amount": "12439221790"
+        },
+        "txHash": "9cc6ebaf9d7aae28b8e43685dece1d5de1a86364fbdd808e5255c61a82edc413",
+        "ledger": 6301649
+      },
+      {
+        "event": {
+          "name": "withdraw_claimed",
+          "user": "GCQCDVI7EVVRTG5SB7XJKNSSZLTNMOQDREJA3CKE24FF56YHKKJOZMVA",
+          "round": 110,
+          "shares": "14205450750",
+          "amount": "15497304385"
+        },
+        "txHash": "09dc67fec2db6469c92cd022fedd3a5172c1656f21c2f0810ec76f27a9a8f10f",
+        "ledger": 6301692
+      },
+      {
+        "event": {
+          "name": "withdraw_claimed",
+          "user": "GDDTVYYMMFYQ7G5ROI4SQV3WNKV4JQ23NYP6ECNFPTCMVDUXHXUSOWSE",
+          "round": 110,
+          "shares": "7404297292",
+          "amount": "8077649270"
+        },
+        "txHash": "0f3e05df740ee401c4887e62f7f23e9f26415291a7a77f69a85a9e26ba201579",
+        "ledger": 6301713
       }
     ],
     "111": [
