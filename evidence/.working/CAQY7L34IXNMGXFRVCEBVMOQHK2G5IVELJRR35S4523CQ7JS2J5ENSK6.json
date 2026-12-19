@@ -1,5 +1,5 @@
 {
-  "cursor": "0027206882653372415-4294967295",
+  "cursor": "0027207402344415231-4294967295",
   "rounds": {
     "1": [
       {
@@ -549,6 +549,58 @@
         },
         "txHash": "ef3d6881aa58a2800c30277e9f7557b45a2bd90e49d43af7a90f04ea59221627",
         "ledger": 6334578
+      },
+      {
+        "event": {
+          "name": "bid_filled",
+          "round": 179,
+          "bidder": "GAUGTH66VTM75FRZ3EQMNZI6ETDJJTI7DSPZE2G652WCQDKFWLMD3QQI",
+          "notional": "15906031000",
+          "premiumBps": 93,
+          "premium": "147926088",
+          "notionalSoldAfter": "166703635654"
+        },
+        "txHash": "92c47bab3dd55b8c9a935f77368bc9920923b08ae005047ebe90e6ab3ddd796f",
+        "ledger": 6334615
+      },
+      {
+        "event": {
+          "name": "bid_filled",
+          "round": 179,
+          "bidder": "GDKMXFPK4MBK2WOUUWAUK5X6JVFIQ7UWTTZBPU2YEKGVS5O6WBW3F6GD",
+          "notional": "10425300000",
+          "premiumBps": 87,
+          "premium": "90700110",
+          "notionalSoldAfter": "177128935654"
+        },
+        "txHash": "d4e267cd98dcaccee74346d6141fc0bbed393f9324a2fc62e5f4c65f385d7978",
+        "ledger": 6334629
+      },
+      {
+        "event": {
+          "name": "bid_filled",
+          "round": 179,
+          "bidder": "GDHIENTJAHPJKBXLSVASRAHS6EUNZRGNHNHZCNIMOQNIGR73W3C6XZHS",
+          "notional": "14280821543",
+          "premiumBps": 81,
+          "premium": "115674654",
+          "notionalSoldAfter": "191409757197"
+        },
+        "txHash": "deb416408bc3108b08cb3b7d802dc13a8ddad53df5a81244bc47a68a5f06569f",
+        "ledger": 6334640
+      },
+      {
+        "event": {
+          "name": "bid_filled",
+          "round": 179,
+          "bidder": "GAB5WOCNJPEISZSK3MDR64KNNY3D2W5ANHWMEYHUKLNELVPWJDP4KG2S",
+          "notional": "16537548990",
+          "premiumBps": 80,
+          "premium": "132300391",
+          "notionalSoldAfter": "207947306187"
+        },
+        "txHash": "fee9cdfcbec6c3fa7610b439407ac208fa0ed52ec2ffb25d9b8d934360b80f9e",
+        "ledger": 6334644
       }
     ]
   },
