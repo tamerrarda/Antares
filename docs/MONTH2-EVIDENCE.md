@@ -14,9 +14,7 @@ yet._
 | Interview script | [docs/discovery/INTERVIEW-SCRIPT.md](discovery/INTERVIEW-SCRIPT.md) |
 | Interview form (the questions participants answer) | https://forms.gle/ZH9yB7JPrt4Vx2rs9 |
 | Recruitment post on X ([@antares_finance](https://x.com/antares_finance)) | https://x.com/antares_finance/status/2127702270619852894 |
-| Form responses, anonymised, with summary charts | **pending** (exported at month end) |
-| Responses received by direct message (screenshots, names removed) | **pending** |
-| Summary of each interview | [docs/discovery/interviews/](discovery/interviews/) |
+| Written interviews: the form responses, anonymised, with summary charts and a short summary | **pending** (exported at month end) |
 | Mainnet waitlist (linked from every page of the app) | https://forms.gle/LoGp3u3qPT2UArYa8 |
 | Waitlist export: number of sign-ups and stated sizes | **pending** (exported at month end) |
 | Participant explainer video (captioned) | https://youtu.be/kOTdbJE6Sh8 (3 minutes, English captions uploaded, not auto-generated) |
