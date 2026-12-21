@@ -32,7 +32,7 @@ yet._
 | Storage lifetime and the Extend (`restore_position`) control | [My positions](https://antaresfinance.vercel.app/app/positions/) |
 | Changes targeting the barriers found in interviews and tests | **pending** |
 | Screenshots before the changes | [docs/discovery/screenshots/before/](discovery/screenshots/before/) |
-| Screenshots after the changes | **pending** |
+| Screenshots after the changes | [docs/discovery/screenshots/](discovery/screenshots/) (before and after side by side, with what changed on each page); barrier-driven changes: **pending** |
 | Product demo before month 2 | https://youtu.be/DZVIbPifVng |
 | Product demo after month 2 | **pending** |
 | User-test recordings (at least 5, during live auctions, before and after the changes) | **pending** |
