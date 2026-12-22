@@ -27,9 +27,7 @@ testnet XLM while a round was running, so the deposit has to wait.
 | [Vault, right after the deposit](after/app-wallet-deposit-waiting.png) | The deposit panel says the deposit is waiting for the round to end and how to collect it |
 | [Vault, full page](after/app-wallet-full.png) | "You have 20.0 XLM waiting", with the **Remind me to collect it** calendar file and **Take it back** |
 | [My positions, full page](after/positions-wallet-full.png) | The waiting deposit in the total and per vault; the **Storage lifetime** section with its **Extend** button |
-
-The prompt to collect a waiting deposit, shown on every page, appears once the round ends and the
-deposit can be collected; its picture is added then.
+| [Vault, after the round ended](after/app-wallet-collect.png) | The prompt under the banner, shown on every page: "20.0 XLM is waiting … collect it once to turn it into shares", with **Collect as shares**; the vault panel offers the same |
 
 ## Changes from the written interviews
 
@@ -38,4 +36,6 @@ taken on 22 December 2026 with the same bidder.
 
 | Picture | What it shows |
 |---|---|
+| [Auction card](after/auction-lowest-price.png) | Under "Auction ends in", **Lowest price**: the floor and when it comes, that waiting is cheaper but the option can sell out first, and a calendar reminder for ten minutes before it |
+| [Bid panel](after/auction-bid-panel.png) | What you buy, what it costs now and that this is the most you can lose, and what you get back |
 | [My positions, Storage lifetime](after/positions-extend.png) | **Extend** is now a proper button, highlighted when a position has been archived |

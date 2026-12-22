@@ -4,9 +4,6 @@ Everything delivered in month 2, in one place, for a reader with no technical ba
 is a link you can open; nothing here has to be taken on trust. Sprint: 23 November → 22 December
 2026. Network: Stellar testnet only, no real funds, contracts unchanged.
 
-_This page is filled in as the month goes; a line still marked **pending** has not been delivered
-yet._
-
 ## 1 · Customer discovery and findings
 
 | What | Where |
@@ -32,7 +29,7 @@ yet._
 | Storage lifetime and the Extend (`restore_position`) control | [My positions](https://antaresfinance.vercel.app/app/positions/) |
 | Changes targeting the barriers found in the written interviews | the auction card shows when the lowest price comes, with a calendar reminder; the bid panel says what you buy, what it costs and the most you can lose; Extend on My positions is a proper button (barriers in [FINDINGS-MONTH2.md](FINDINGS-MONTH2.md#3--what-people-told-us)) |
 | Screenshots before the changes | [docs/discovery/screenshots/before/](discovery/screenshots/before/) |
-| Screenshots after the changes | [docs/discovery/screenshots/](discovery/screenshots/) (before and after side by side, with what changed on each page); barrier-driven changes: **pending** |
+| Screenshots after the changes | [docs/discovery/screenshots/](discovery/screenshots/) (before and after side by side, with what changed on each page); barrier-driven changes: [the auction card, the bid panel and Extend](discovery/screenshots/README.md#changes-from-the-written-interviews) |
 | Product demo before month 2 | https://youtu.be/DZVIbPifVng |
 | Product demo after month 2 | https://youtu.be/kOTdbJE6Sh8 (recorded 9 December 2026 on the month-2 app, with the next-auction notice on every page and a bid in a live auction; the same video serves as the participant explainer) |
 | Testnet bids and deposits made by participants (explorer links) | [docs/discovery/OUTSIDE-ACTIVITY.md](discovery/OUTSIDE-ACTIVITY.md) (every non-team deposit and bid, with testing marked as such) |

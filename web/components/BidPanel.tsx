@@ -100,6 +100,11 @@ export function BidPanel({
     }
   }
 
+  // The amount the list below speaks of: what was typed, or else what is still on offer, which is
+  // what the empty box shows; 1,000 XLM only if nothing is left.
+  const left = epoch.notional_offered - epoch.notional_sold;
+  const shown = notional !== null && notional > 0n ? notional : left > 0n ? left : 10_000_000_000n;
+
   return (
     <div className="anyone" style={{ marginTop: 22 }}>
       <h3 style={{ margin: "0 0 6px", fontSize: "0.95rem" }}>Buy this option</h3>
@@ -108,20 +113,14 @@ export function BidPanel({
         against the notional you take. If it finishes at or below, you receive nothing and the premium is
         gone. That is the whole trade.
       </p>
-      <ul className="sub" style={{ margin: "6px 0 0", paddingLeft: 18 }}>
+      <ul className="sub" style={{ margin: "6px 0 0", paddingLeft: 18, flex: "1 1 100%" }}>
         <li>
-          <b>What you buy:</b> the right to the rise above {price(epoch.strike)} on{" "}
-          {notional !== null && notional > 0n ? amount(notional) : amount(10_000_000_000n)} XLM until{" "}
+          <b>What you buy:</b> the right to the rise above {price(epoch.strike)} on {amount(shown)} XLM until{" "}
           {when(epoch.expiry)}.
         </li>
         <li>
-          <b>What it costs now:</b> about{" "}
-          {amount(
-            ((notional !== null && notional > 0n ? notional : 10_000_000_000n) *
-              BigInt(epoch.current_premium_bps)) /
-              BPS,
-          )}{" "}
-          XLM at {bps(epoch.current_premium_bps)}. <b>That is the most you can lose.</b>
+          <b>What it costs now:</b> about {amount((shown * BigInt(epoch.current_premium_bps)) / BPS)} XLM at{" "}
+          {bps(epoch.current_premium_bps)}. <b>That is the most you can lose.</b>
         </li>
         <li>
           <b>What you get back:</b> nothing if XLM ends at or below {price(epoch.strike)}; otherwise the rise

@@ -94,6 +94,7 @@ export function FleetNotices() {
           </span>
           <button
             type="button"
+            className="ghost hot"
             disabled={busy !== null || wallet.wrongNetwork}
             onClick={() => void collect(r.instance.tokenSuffix)}
           >
