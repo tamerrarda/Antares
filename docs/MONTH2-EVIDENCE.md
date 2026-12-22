@@ -14,7 +14,7 @@ yet._
 | Interview script | [docs/discovery/INTERVIEW-SCRIPT.md](discovery/INTERVIEW-SCRIPT.md) |
 | Interview form (the questions participants answer) | https://forms.gle/ZH9yB7JPrt4Vx2rs9 |
 | Recruitment post on X ([@antares_finance](https://x.com/antares_finance)) | https://x.com/antares_finance/status/2127702270619852894 |
-| Written interviews: the form responses, anonymised, with summary charts and a short summary | [docs/discovery/forms/](discovery/forms/) (13 responses as a spreadsheet and PDF, summary charts, a one-line summary of each response) |
+| Written interviews: the form responses, anonymised, with summary charts and a short summary | [docs/discovery/forms/](discovery/forms/) (14 responses as a spreadsheet and PDF, summary charts, a one-line summary of each response) |
 | Mainnet waitlist (linked from every page of the app) | https://forms.gle/LoGp3u3qPT2UArYa8 |
 | Waitlist export: number of sign-ups and stated sizes | [docs/discovery/waitlist/](discovery/waitlist/) (15 sign-ups with stated sizes; 19,998 automated responses excluded) |
 | Participant explainer video (captioned) | https://youtu.be/kOTdbJE6Sh8 (3 minutes, English captions uploaded, not auto-generated) |

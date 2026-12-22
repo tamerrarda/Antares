@@ -46,25 +46,25 @@ The full list, with a link to every transaction, is in
 ## 3 · What people told us
 
 We recruited through the [post on X](https://x.com/antares_finance/status/2127702270619852894) and
-asked people to fill in a [seven-question form](https://forms.gle/ZH9yB7JPrt4Vx2rs9). 13 people
+asked people to fill in a [seven-question form](https://forms.gle/ZH9yB7JPrt4Vx2rs9). 14 people
 answered. The answers, a one-line summary of each and charts are in [discovery/forms/](discovery/forms/).
 
-- **Who they are:** 4 hold XLM long-term, 2 trade it actively, 2 trade crypto but rarely XLM, 2 build on
+- **Who they are:** 5 hold XLM long-term, 2 trade it actively, 2 trade crypto but rarely XLM, 2 build on
   Stellar, 1 trades options, 2 other.
-- **Would they buy the option at 0.55%–2.80%?** 5 yes, even at the higher price; 6 only near the lower
+- **Would they buy the option at 0.55%–2.80%?** 6 yes, even at the higher price; 6 only near the lower
   price; 1 not at these prices; 1 not sure what they would be buying.
-- **What would get them to a 45-minute auction?** A calendar reminder (8), checking the website (7), a
+- **What would get them to a 45-minute auction?** A calendar reminder (8), checking the website (8), a
   Telegram or X notification (2); 1 cannot be online at a fixed time.
-- **Would they deposit?** 5 yes, 6 depending on the premium, 2 no.
+- **Would they deposit?** 5 yes, 7 depending on the premium, 2 no.
 - **Does it matter that nobody can freeze or redirect funds?** The deciding factor for 9, nice to have
-  for 3, not important for 1.
-- **Had they tried the app?** 7 deposited, 3 bid, 2 opened it, 1 had not.
+  for 4, not important for 1.
+- **Had they tried the app?** 7 deposited, 3 bid, 2 opened it, 2 had not.
 
 Three barriers came out of the answers, and each got a change in the app:
 
 | Barrier | Change |
 |---|---|
-| Most buyers would buy only near the lower price, which comes at the end of the auction | The auction card shows when the lowest price comes and offers a calendar reminder ten minutes before it |
+| Half the buyers would buy only near the lower price, which comes at the end of the auction | The auction card shows when the lowest price comes and offers a calendar reminder ten minutes before it |
 | One person was not sure what they would be buying | The bid panel spells out what you buy, what it costs now, that this is the most you can lose, and what you get back |
 | A fixed-time auction is easy to miss | Calendar reminders for the next auction (shipped earlier in the month) and for the lowest price |
 
