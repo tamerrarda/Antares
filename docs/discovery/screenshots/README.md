@@ -30,3 +30,12 @@ testnet XLM while a round was running, so the deposit has to wait.
 
 The prompt to collect a waiting deposit, shown on every page, appears once the round ends and the
 deposit can be collected; its picture is added then.
+
+## Changes from the written interviews
+
+The changes made for the barriers in [FINDINGS-MONTH2.md](../../FINDINGS-MONTH2.md#3--what-people-told-us),
+taken on 22 December 2026 with the same bidder.
+
+| Picture | What it shows |
+|---|---|
+| [My positions, Storage lifetime](after/positions-extend.png) | **Extend** is now a proper button, highlighted when a position has been archived |

@@ -4,7 +4,7 @@ import type { EpochInfo } from "@antares/bindings";
 import { useEffect, useState } from "react";
 
 import { parseAmount } from "../lib/amount.ts";
-import { amount, bps, price } from "../lib/format.ts";
+import { amount, bps, price, when } from "../lib/format.ts";
 import { previewBid, type Preview } from "../lib/preview.ts";
 import { writeClient } from "../lib/vault.ts";
 import { Refusal } from "./Refusal.tsx";
@@ -108,6 +108,26 @@ export function BidPanel({
         against the notional you take. If it finishes at or below, you receive nothing and the premium is
         gone. That is the whole trade.
       </p>
+      <ul className="sub" style={{ margin: "6px 0 0", paddingLeft: 18 }}>
+        <li>
+          <b>What you buy:</b> the right to the rise above {price(epoch.strike)} on{" "}
+          {notional !== null && notional > 0n ? amount(notional) : amount(10_000_000_000n)} XLM until{" "}
+          {when(epoch.expiry)}.
+        </li>
+        <li>
+          <b>What it costs now:</b> about{" "}
+          {amount(
+            ((notional !== null && notional > 0n ? notional : 10_000_000_000n) *
+              BigInt(epoch.current_premium_bps)) /
+              BPS,
+          )}{" "}
+          XLM at {bps(epoch.current_premium_bps)}. <b>That is the most you can lose.</b>
+        </li>
+        <li>
+          <b>What you get back:</b> nothing if XLM ends at or below {price(epoch.strike)}; otherwise the rise
+          above it, paid in XLM, which you collect on Claims.
+        </li>
+      </ul>
 
       <div style={{ display: "flex", gap: 10, flexWrap: "wrap", margin: "10px 0" }}>
         <label style={{ flex: "1 1 160px" }}>

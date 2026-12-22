@@ -78,3 +78,27 @@ export function collectReminders(vaultId: string, name: string, e: EpochInfo): R
   }
   return e.phase.tag === "Active" ? [expiry] : [];
 }
+
+/** Minutes before the auction ends that the lowest-price reminder alerts. */
+export const FLOOR_ALARM_MINUTES = 10;
+
+/**
+ * **When the auction reaches its lowest price.** The price falls in a straight line and reaches the
+ * floor as the auction ends, so the cheapest minutes are the last ones. Most buyers we asked would buy
+ * only near the lower price; this gives them the moment instead of making them watch the curve. The
+ * option can sell out before then, and the body says so.
+ */
+export function floorReminder(vaultId: string, name: string, e: EpochInfo): Reminder[] {
+  if (e.phase.tag !== "Auction") return [];
+  return [
+    {
+      uid: `${vaultId.slice(0, 8)}-r${e.round}-floor`,
+      at: e.auction_end,
+      title: `Antares — ${name} auction reaches its lowest price`,
+      body:
+        `The price falls to ${(e.params.premium_floor_bps / 100).toFixed(2)} % as the auction ends. ` +
+        "The last minutes are the cheapest, but the option can sell out before then.",
+      alarmMinutes: FLOOR_ALARM_MINUTES,
+    },
+  ];
+}

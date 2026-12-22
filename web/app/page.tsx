@@ -16,7 +16,9 @@ import { useVault } from "../components/useVault.ts";
 import { useWallet } from "../components/useWallet.ts";
 import { deployment } from "../lib/deployment.ts";
 import { amount, bps, duration, price, when, whenParts } from "../lib/format.ts";
+import { downloadCalendar } from "../lib/calendar.ts";
 import { faceOf, windowOpensAt } from "../lib/phase.ts";
+import { floorReminder } from "../lib/reminders.ts";
 
 /** "7-day · 3%", from the round's own parameters rather than from a name somebody typed. */
 function vaultName(epochSeconds: bigint, otmBps: number): string {
@@ -120,6 +122,25 @@ export default function VaultPage() {
                   <div style={{ marginTop: 18 }}>
                     <span className="k">Auction ends in</span>
                     <span className="big clock">{duration(Number(epoch.auction_end) - now) ?? "closed"}</span>
+                  </div>
+                  <div style={{ marginTop: 18 }}>
+                    <span className="k">Lowest price</span>
+                    <span className="sub" style={{ display: "block" }}>
+                      {bps(p.premium_floor_bps)} at {when(epoch.auction_end)}, as the auction ends. Waiting is
+                      cheaper, but the option can sell out first.
+                    </span>
+                    <button
+                      type="button"
+                      className="linkish"
+                      onClick={() =>
+                        downloadCalendar(
+                          `antares-lowest-price-round-${epoch.round}.ics`,
+                          floorReminder(d.vaultId, vaultName(p.epoch_duration, p.strike_bps_otm), epoch),
+                        )
+                      }
+                    >
+                      remind me near the lowest price (calendar)
+                    </button>
                   </div>
                 </div>
               </div>

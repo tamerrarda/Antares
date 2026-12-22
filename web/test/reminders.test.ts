@@ -6,7 +6,13 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 
 import { calendar } from "../lib/calendar.ts";
-import { ALARM_MINUTES, auctionReminders, collectReminders } from "../lib/reminders.ts";
+import {
+  ALARM_MINUTES,
+  auctionReminders,
+  collectReminders,
+  FLOOR_ALARM_MINUTES,
+  floorReminder,
+} from "../lib/reminders.ts";
 
 const NOW = 1_800_000_000;
 const GAP = 7_200;
@@ -31,7 +37,7 @@ function epoch(phase: Phase["tag"], over: Partial<EpochInfo> = {}): EpochInfo {
     shares_outstanding: 0n,
     last_pps: 0n,
     void_available_at: 0n,
-    params: { min_idle_gap: BigInt(GAP) } as EpochInfo["params"],
+    params: { min_idle_gap: BigInt(GAP), premium_floor_bps: 40 } as EpochInfo["params"],
     ...over,
   };
 }
@@ -97,4 +103,16 @@ test("collecting: during an auction both endings, during the round its expiry, o
     [BigInt(NOW + 259_200)],
   );
   assert.deepEqual(collectReminders("A", "a", epoch("Idle")), []);
+});
+
+test("the lowest-price reminder exists only during an auction and alerts before it ends", () => {
+  assert.deepEqual(floorReminder("CABCDEFGH", "3-day · 3%", epoch("Active")), []);
+  assert.deepEqual(floorReminder("CABCDEFGH", "3-day · 3%", epoch("Idle")), []);
+  const [r, ...rest] = floorReminder("CABCDEFGH", "3-day · 3%", epoch("Auction"));
+  assert.equal(rest.length, 0);
+  assert.equal(r!.at, BigInt(NOW + 900));
+  assert.equal(r!.alarmMinutes, FLOOR_ALARM_MINUTES);
+  assert.equal(r!.uid, "CABCDEFG-r12-floor");
+  assert.match(r!.body, /0\.40 %/);
+  assert.match(calendar([r!]), /TRIGGER:-PT10M/);
 });

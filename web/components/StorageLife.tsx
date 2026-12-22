@@ -104,6 +104,7 @@ export function StorageLife({ rows }: { readonly rows: readonly FleetRow[] }) {
               </span>
               <button
                 type="button"
+                className={`ghost${s.kind === "archived" ? " hot" : ""}`}
                 disabled={busy !== null || wallet.wrongNetwork}
                 onClick={() => void extend(suffix)}
               >
