@@ -11,9 +11,9 @@ is a link you can open; nothing here has to be taken on trust. Sprint: 23 Novemb
 | Interview script | [docs/discovery/INTERVIEW-SCRIPT.md](discovery/INTERVIEW-SCRIPT.md) |
 | Interview form (the questions participants answer) | https://forms.gle/ZH9yB7JPrt4Vx2rs9 |
 | Recruitment post on X ([@antares_finance](https://x.com/antares_finance)) | https://x.com/antares_finance/status/2127702270619852894 |
-| Written interviews: the form responses, anonymised, with summary charts and a short summary | [docs/discovery/forms/](discovery/forms/) (14 responses as a spreadsheet and PDF, summary charts, a one-line summary of each response) |
+| Written interviews: the form responses, anonymised, with summary charts and a short summary | [docs/discovery/forms/](discovery/forms/) (17 responses as a spreadsheet and PDF, summary charts, a one-line summary of each response) |
 | Mainnet waitlist (linked from every page of the app) | https://forms.gle/LoGp3u3qPT2UArYa8 |
-| Waitlist export: number of sign-ups and stated sizes | [docs/discovery/waitlist/](discovery/waitlist/) (15 sign-ups with stated sizes; 19,998 automated responses excluded) |
+| Waitlist export: number of sign-ups and stated sizes | [docs/discovery/waitlist/](discovery/waitlist/) (17 sign-ups with stated sizes; 19,998 automated responses excluded) |
 | Participant explainer video (captioned) | https://youtu.be/kOTdbJE6Sh8 (3 minutes, English captions uploaded, not auto-generated) |
 | Findings note, ending in continue / pivot / park | [docs/FINDINGS-MONTH2.md](FINDINGS-MONTH2.md) |
 | Round and buyer-edge figures behind the note | [scripts/findings-stats.ts](../scripts/findings-stats.ts), with the price data it used in [docs/discovery/data/](discovery/data/) |
