@@ -9,7 +9,7 @@
 [advisories]
 yanked = "deny"
 
-# Two accepted advisories, each triaged in writing rather than waved through by
+# Accepted advisories, each triaged in writing rather than waved through by
 # widening a setting. Everything not listed here still fails the build.
 ignore = [
     { id = "RUSTSEC-2024-0436", reason = """
@@ -44,6 +44,56 @@ anything in this repository starts verifying a signature inside the contract
 rather than in a test — that would put the code in the wasm and this reasoning
 would no longer hold.
 """ },
+    # --- Published September-December 2026 and triaged 2026-12-26. The graph did not change;
+    # the advisory database did. `rustix` and `pin-project-lite` were simply updated. What is
+    # listed below either has no compatible fix, or has one that changes the vault's wasm hash.
+    { id = "RUSTSEC-2026-0620", reason = """
+`curve25519-dalek` can return wrong scalar multiplications on its AVX-512 backend. It is in the
+HOST build only (soroban-env-host, ed25519-dalek): `cargo tree --target wasm32v1-none -e
+normal,no-proc-macro -p antares-vault` does not contain it. The backend is also not selected by
+the pinned stable toolchain: 4.1.3 needs nightly for it, and 5.0.0 needs a cfg or target features
+this repository never sets. The fix is `>=5.1.0` and ed25519-dalek 2.2.0 requires `^4`.
+Remove when soroban-sdk moves to an ed25519-dalek built on curve25519-dalek >= 5.1.0.
+""" },
+    { id = "RUSTSEC-2026-0649", reason = "serde_json, see RUSTSEC-2026-0650 below." },
+    { id = "RUSTSEC-2026-0650", reason = """
+Covers the three `serde_json 1.0.151` advisories (0649, 0650, 0659). All three need untrusted JSON.
+Here serde_json runs in build scripts, proc macros and the test host, on files from this
+repository, and it is not linked into the wasm.
+A fix exists (1.0.157) and is held back on purpose: measured 2026-12-26, that bump alone changes
+the vault's wasm hash, because the SDK's macros depend on it. A new hash is a deliberate event
+here, not a side effect of an advisory.
+**Take the update, and remove these three entries, with the next intentional wasm rebuild.**
+""" },
+    { id = "RUSTSEC-2026-0659", reason = "serde_json, see RUSTSEC-2026-0650 above." },
+    { crate = "serde@1.0.229", reason = """
+Yanked, with no reason published and no advisory against it. 1.0.230 is available and, like
+serde_json above, changes the vault's wasm hash. Update all three serde crates with the next
+intentional wasm rebuild.
+""" },
+    { crate = "serde_core@1.0.229", reason = "Yanked together with serde 1.0.229, see above." },
+    { crate = "serde_derive@1.0.229", reason = "Yanked together with serde 1.0.229, see above." },
+    { id = "RUSTSEC-2026-0543", reason = """
+`chrono` is unmaintained. It is an optional dependency of serde_with that no build here enables:
+it is in the lockfile and in no `cargo tree --target all` output, so it is never compiled.
+""" },
+    { id = "RUSTSEC-2026-0574", reason = """
+Covers the nine `heapless 0.8.0` advisories (0574 to 0582). Unlike everything else in this list,
+heapless IS in the wasm graph, through stellar-strkey 0.0.16, so it is accepted on what is called
+rather than on where it runs. The advisories concern Deque, IndexMap, HistoryBuf, SortedLinkedList,
+Spsc, the memory pools and a panicking element `Drop` in `Vec`'s iterator. stellar-strkey uses only
+`String` and `Vec<u8>`: none of those types, and no element that has a `Drop`.
+The fix is `>=0.9.4` and stellar-strkey requires `^0.8`.
+Remove when soroban-sdk ships a stellar-strkey on heapless >= 0.9.4.
+""" },
+    { id = "RUSTSEC-2026-0575", reason = "heapless, see RUSTSEC-2026-0574 above." },
+    { id = "RUSTSEC-2026-0576", reason = "heapless, see RUSTSEC-2026-0574 above." },
+    { id = "RUSTSEC-2026-0577", reason = "heapless, see RUSTSEC-2026-0574 above." },
+    { id = "RUSTSEC-2026-0578", reason = "heapless, see RUSTSEC-2026-0574 above." },
+    { id = "RUSTSEC-2026-0579", reason = "heapless, see RUSTSEC-2026-0574 above." },
+    { id = "RUSTSEC-2026-0580", reason = "heapless, see RUSTSEC-2026-0574 above." },
+    { id = "RUSTSEC-2026-0581", reason = "heapless, see RUSTSEC-2026-0574 above." },
+    { id = "RUSTSEC-2026-0582", reason = "heapless, see RUSTSEC-2026-0574 above." },
 ]
 
 [licenses]
