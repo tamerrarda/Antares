@@ -1,5 +1,5 @@
 {
-  "cursor": "0027732066959359999-4294967295",
+  "cursor": "0027732582355435519-4294967295",
   "rounds": {
     "1": [
       {
@@ -310,6 +310,61 @@
         },
         "txHash": "511c4bdf94c6373134d97c4733fc42c33ed941f98f9a680552e7d0d8eee83f65",
         "ledger": 6456870
+      },
+      {
+        "event": {
+          "name": "withdraw_claimed",
+          "user": "GAJOH3HADUYRVOZDDIJYUMISRFLPAN6U4NHNR5CSWP7THGVUE7U47WHF",
+          "round": 179,
+          "shares": "17551852441",
+          "amount": "20027948430"
+        },
+        "txHash": "b9c88586fd24cd2faba11fc9c027c256c491d3e0d1e0db546fe8330497cea9db",
+        "ledger": 6456909
+      },
+      {
+        "event": {
+          "name": "withdraw_claimed",
+          "user": "GCAEVMUYBLM3JRDG5V2MWVAH4MVKMOPYBGB6W4FYQ6QINURF7WLJA7S7",
+          "round": 179,
+          "shares": "5292362653",
+          "amount": "6038973188"
+        },
+        "txHash": "b3b7c1f48902ecef754848f8b1bafe8dcb07a1c10b8375cf1874b846df76afdf",
+        "ledger": 6456935
+      },
+      {
+        "event": {
+          "name": "withdraw_claimed",
+          "user": "GD7U7BWB4TKTXHUAP54TYRQO4EKZAGGK4G4RQJUR6NBVEXQ7MTCZBJTR",
+          "round": 179,
+          "shares": "30347031255",
+          "amount": "34628184064"
+        },
+        "txHash": "953a5dcce8164b3e5b41ff1d996e5080bd0dca3d48b037957c606688ca2cccf5",
+        "ledger": 6456944
+      },
+      {
+        "event": {
+          "name": "withdraw_claimed",
+          "user": "GBH5BFOD6VMKUAGSUEVWCYHZNZDA3VKNUUWMQ3CYAA76ACSKQL2RN3JP",
+          "round": 179,
+          "shares": "26183229205",
+          "amount": "29876981135"
+        },
+        "txHash": "c5f6813b0705e18017de11b060f811aaf970ff9426c2540fd73f5bfd4d2e5f58",
+        "ledger": 6456945
+      },
+      {
+        "event": {
+          "name": "withdraw_claimed",
+          "user": "GC6T3N6Q6DHLJGJDU7O3KM3MXW6YBBHDSHUZU3KILS7VKOQIZ4J2O4P6",
+          "round": 179,
+          "shares": "10213561860",
+          "amount": "11654421714"
+        },
+        "txHash": "319628c9ce618479da35275cc932b6772089faefadbf2aede10f4967590ee490",
+        "ledger": 6456983
       }
     ]
   },
