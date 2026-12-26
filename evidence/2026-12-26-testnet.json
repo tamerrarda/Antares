@@ -536,6 +536,339 @@
         ],
         "complete": false
       }
+    },
+    {
+      "vault": "CD7QODWTVHCRIIBK62LWPA2UEVRX7N7MX6RYIL3I3CYAU2CE462Y7K2R",
+      "round": 113,
+      "outcome": "Settled",
+      "openedAt": 1797694255,
+      "expiry": 1798299055,
+      "closedAt": 1798299630,
+      "txHashes": [
+        "94d43fc2480a12225ab051fbc711a4a8a36dda90df9c1613927fce54ee43fcc4",
+        "d38fc9bc276aebf30de5520372faea6760809b4b37406253e5362df13004db57",
+        "95b6900a8ea98f408de8ae52967329c2df16b35caec2f5731a3989bc991326dd",
+        "3fd5435baf8d3b44f5d22a8515c9d1bba356991fd6bedfcb0b6c12908f80bfe6",
+        "eb0c99cc28605a75b4e16c3fae06a0b152d78c40a6b1a8a11909c0228735bddd",
+        "a76c927740e3aaba7b414f1ca20de412b5db8bb0d7cfc5253c2ac6b619160955",
+        "dfae21a3f332f2eb448f6df77a1f13ed2a3989aa05876aae884f7010f2bb74e6",
+        "8472a8a74b43d90810faebc75c9fef930499d1b144c6f225872b371d05486ffb",
+        "5f3d39f6abf18c55ee65df5417f878faed760583652ab47d02b139202536d7b5",
+        "e286086c9f73337a92f9c842de1fa4df0f2d3187209bdae51f7155655a2b266b",
+        "9791fe6f0a5c7a8bad9867dd043cda740b4a40bf070084526a9c736787f43e8c",
+        "e86556086101a72dcae36e5b2937a268e2cc6d209dcb232729a9104cabb1aaa7",
+        "789709d74594d2350eabdfe7255220d5ac32afe3ea514a3e903b3a791934cc38",
+        "b91ec92c89383d8571e2db650b6011c7a34e9041ba53eeb9c44a0e5dfaed3887",
+        "4a584d71b0f5f742be25358a6596866cc2dec97cbbb0697622f831fbe190c8dc",
+        "f5f86f1e753271df6cbcd1aa499208924dd9881eb7d7618b44366377453b99ac",
+        "e54506ab5de1e5684d8c0c8f52074c969c5ec595acd84b847db3b968c95a2df2",
+        "c10d46ef624bb21d59eba0925ca0b87558369cdb19b2d73e4efc6c2d2f293489",
+        "7bab982f87743c9bc314cb3ca49095936b56ce9998713f8f5ee59b2f974f61e3",
+        "378f8924b7d33f254d693287c3243716d3635e99c6d27c958a1a94c1efc3c0b9",
+        "f530a883c03654aa9ddd4de0c1c5ae940d9d4cedefb32b7962c4269ab6e8f0f4"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 113,
+          "strike": "1230050",
+          "expiry": 1798299055,
+          "openedAt": 1797694255,
+          "auctionEnd": 1797696955,
+          "notionalOffered": "198192702677",
+          "openTwap": "1194224",
+          "premiumStartBps": 500,
+          "premiumFloorBps": 112
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GB4ZLTXUKDHBNTCZG2V44OCMY2JKXASDSPPLJWKHYZSZF5S4WANQR4Z2",
+          "notional": "2554200000",
+          "premiumBps": 406,
+          "premium": "103700520",
+          "notionalSoldAfter": "2554200000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GDHAOR7STNACUKLQNVLZOUHXLTEGCWIXEOZ75PLWUNWXKH3F6KGK7TMQ",
+          "notional": "1565790000",
+          "premiumBps": 336,
+          "premium": "52610544",
+          "notionalSoldAfter": "4119990000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GAR43NKULGBOLGM5TXV6HHGGUMSGJY47NUTJM5Y4DFDX323DAA6R3TT3",
+          "notional": "5025940000",
+          "premiumBps": 312,
+          "premium": "156809328",
+          "notionalSoldAfter": "9145930000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GAR43NKULGBOLGM5TXV6HHGGUMSGJY47NUTJM5Y4DFDX323DAA6R3TT3",
+          "notional": "11518480000",
+          "premiumBps": 282,
+          "premium": "324821136",
+          "notionalSoldAfter": "20664410000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GDJ5AJIBTTQFKXH23UE4L5O4M5G2S6SEGBVUB3TUUOV3MCC2OTSDSS3N",
+          "notional": "19069210000",
+          "premiumBps": 240,
+          "premium": "457661040",
+          "notionalSoldAfter": "39733620000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GCX5NQKPJDIRO4CBMI3QHSRIMOBX2FTYPYYAOGJSSMDRR7K2KWFIACVT",
+          "notional": "14577040000",
+          "premiumBps": 237,
+          "premium": "345475848",
+          "notionalSoldAfter": "54310660000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GDKEGNXL3AM2Z7HK7RGNGLJTW2DGXQTFQNV4AMJGJ4P4ETTQP6BYW3I5",
+          "notional": "11752260000",
+          "premiumBps": 235,
+          "premium": "276178110",
+          "notionalSoldAfter": "66062920000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GD55KF6WVFZJBGXXWLOSTPGSKN46Z34CQUV3GJOBDFHYSWSWC45HOHOX",
+          "notional": "11722910000",
+          "premiumBps": 210,
+          "premium": "246181110",
+          "notionalSoldAfter": "77785830000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GBWVL5XNB7A5THNXJAMDANXLPLFFPHOZ2D6LMDUPFZ4JM4OVDHO4UMIT",
+          "notional": "13750400000",
+          "premiumBps": 172,
+          "premium": "236506880",
+          "notionalSoldAfter": "91536230000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GDKMXFPK4MBK2WOUUWAUK5X6JVFIQ7UWTTZBPU2YEKGVS5O6WBW3F6GD",
+          "notional": "7719800000",
+          "premiumBps": 171,
+          "premium": "132008580",
+          "notionalSoldAfter": "99256030000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GCX5NQKPJDIRO4CBMI3QHSRIMOBX2FTYPYYAOGJSSMDRR7K2KWFIACVT",
+          "notional": "20022810000",
+          "premiumBps": 169,
+          "premium": "338385489",
+          "notionalSoldAfter": "119278840000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GACNMQ4UJ6VECUHQHUQ2JG4ZT5OBECQLWPU3MYRSUM4XS6AC2YX74TRG",
+          "notional": "25777384000",
+          "premiumBps": 153,
+          "premium": "394393975",
+          "notionalSoldAfter": "145056224000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GDKMXFPK4MBK2WOUUWAUK5X6JVFIQ7UWTTZBPU2YEKGVS5O6WBW3F6GD",
+          "notional": "10033100000",
+          "premiumBps": 153,
+          "premium": "153506430",
+          "notionalSoldAfter": "155089324000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GDKMXFPK4MBK2WOUUWAUK5X6JVFIQ7UWTTZBPU2YEKGVS5O6WBW3F6GD",
+          "notional": "10853600000",
+          "premiumBps": 135,
+          "premium": "146523600",
+          "notionalSoldAfter": "165942924000"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GDHIENTJAHPJKBXLSVASRAHS6EUNZRGNHNHZCNIMOQNIGR73W3C6XZHS",
+          "notional": "13083461769",
+          "premiumBps": 128,
+          "premium": "167468310",
+          "notionalSoldAfter": "179026385769"
+        },
+        {
+          "name": "bid_filled",
+          "round": 113,
+          "bidder": "GAB5WOCNJPEISZSK3MDR64KNNY3D2W5ANHWMEYHUKLNELVPWJDP4KG2S",
+          "notional": "19166316908",
+          "premiumBps": 123,
+          "premium": "235745697",
+          "notionalSoldAfter": "198192702677"
+        },
+        {
+          "name": "withdraw_requested",
+          "user": "GA4VGVXGTROQPX3PDKBLXRJ5OSYKAH4IXPDN4CFZZ73W4DCFNXZOHZK3",
+          "round": 113,
+          "shares": "29651729076"
+        },
+        {
+          "name": "withdraw_requested",
+          "user": "GC6T3N6Q6DHLJGJDU7O3KM3MXW6YBBHDSHUZU3KILS7VKOQIZ4J2O4P6",
+          "round": 113,
+          "shares": "12507423712"
+        },
+        {
+          "name": "withdraw_requested",
+          "user": "GCAEVMUYBLM3JRDG5V2MWVAH4MVKMOPYBGB6W4FYQ6QINURF7WLJA7S7",
+          "round": 113,
+          "shares": "10788837022"
+        },
+        {
+          "name": "settled",
+          "round": 113,
+          "spot": "1163439",
+          "strike": "1230050",
+          "notionalSold": "198192702677",
+          "payoutTotal": "0",
+          "premium": "3767976597",
+          "fee": "0",
+          "pps": "11768161",
+          "wclaims": "62310046871"
+        },
+        {
+          "name": "settle_bounty",
+          "round": 113,
+          "to": "GBEBVL3GJJIBSYJSRDVPZJH3P2JKRAMKKCNXC4JQR6AODTLI37WLUS6B",
+          "amount": "9419941"
+        }
+      ],
+      "fills": [
+        {
+          "bidder": "GB4ZLTXUKDHBNTCZG2V44OCMY2JKXASDSPPLJWKHYZSZF5S4WANQR4Z2",
+          "notional": "2554200000",
+          "premium": "103700520",
+          "txHash": "d38fc9bc276aebf30de5520372faea6760809b4b37406253e5362df13004db57"
+        },
+        {
+          "bidder": "GDHAOR7STNACUKLQNVLZOUHXLTEGCWIXEOZ75PLWUNWXKH3F6KGK7TMQ",
+          "notional": "1565790000",
+          "premium": "52610544",
+          "txHash": "95b6900a8ea98f408de8ae52967329c2df16b35caec2f5731a3989bc991326dd"
+        },
+        {
+          "bidder": "GAR43NKULGBOLGM5TXV6HHGGUMSGJY47NUTJM5Y4DFDX323DAA6R3TT3",
+          "notional": "5025940000",
+          "premium": "156809328",
+          "txHash": "3fd5435baf8d3b44f5d22a8515c9d1bba356991fd6bedfcb0b6c12908f80bfe6"
+        },
+        {
+          "bidder": "GAR43NKULGBOLGM5TXV6HHGGUMSGJY47NUTJM5Y4DFDX323DAA6R3TT3",
+          "notional": "11518480000",
+          "premium": "324821136",
+          "txHash": "eb0c99cc28605a75b4e16c3fae06a0b152d78c40a6b1a8a11909c0228735bddd"
+        },
+        {
+          "bidder": "GDJ5AJIBTTQFKXH23UE4L5O4M5G2S6SEGBVUB3TUUOV3MCC2OTSDSS3N",
+          "notional": "19069210000",
+          "premium": "457661040",
+          "txHash": "a76c927740e3aaba7b414f1ca20de412b5db8bb0d7cfc5253c2ac6b619160955"
+        },
+        {
+          "bidder": "GCX5NQKPJDIRO4CBMI3QHSRIMOBX2FTYPYYAOGJSSMDRR7K2KWFIACVT",
+          "notional": "14577040000",
+          "premium": "345475848",
+          "txHash": "dfae21a3f332f2eb448f6df77a1f13ed2a3989aa05876aae884f7010f2bb74e6"
+        },
+        {
+          "bidder": "GDKEGNXL3AM2Z7HK7RGNGLJTW2DGXQTFQNV4AMJGJ4P4ETTQP6BYW3I5",
+          "notional": "11752260000",
+          "premium": "276178110",
+          "txHash": "8472a8a74b43d90810faebc75c9fef930499d1b144c6f225872b371d05486ffb"
+        },
+        {
+          "bidder": "GD55KF6WVFZJBGXXWLOSTPGSKN46Z34CQUV3GJOBDFHYSWSWC45HOHOX",
+          "notional": "11722910000",
+          "premium": "246181110",
+          "txHash": "5f3d39f6abf18c55ee65df5417f878faed760583652ab47d02b139202536d7b5"
+        },
+        {
+          "bidder": "GBWVL5XNB7A5THNXJAMDANXLPLFFPHOZ2D6LMDUPFZ4JM4OVDHO4UMIT",
+          "notional": "13750400000",
+          "premium": "236506880",
+          "txHash": "e286086c9f73337a92f9c842de1fa4df0f2d3187209bdae51f7155655a2b266b"
+        },
+        {
+          "bidder": "GDKMXFPK4MBK2WOUUWAUK5X6JVFIQ7UWTTZBPU2YEKGVS5O6WBW3F6GD",
+          "notional": "7719800000",
+          "premium": "132008580",
+          "txHash": "9791fe6f0a5c7a8bad9867dd043cda740b4a40bf070084526a9c736787f43e8c"
+        },
+        {
+          "bidder": "GCX5NQKPJDIRO4CBMI3QHSRIMOBX2FTYPYYAOGJSSMDRR7K2KWFIACVT",
+          "notional": "20022810000",
+          "premium": "338385489",
+          "txHash": "e86556086101a72dcae36e5b2937a268e2cc6d209dcb232729a9104cabb1aaa7"
+        },
+        {
+          "bidder": "GACNMQ4UJ6VECUHQHUQ2JG4ZT5OBECQLWPU3MYRSUM4XS6AC2YX74TRG",
+          "notional": "25777384000",
+          "premium": "394393975",
+          "txHash": "789709d74594d2350eabdfe7255220d5ac32afe3ea514a3e903b3a791934cc38"
+        },
+        {
+          "bidder": "GDKMXFPK4MBK2WOUUWAUK5X6JVFIQ7UWTTZBPU2YEKGVS5O6WBW3F6GD",
+          "notional": "10033100000",
+          "premium": "153506430",
+          "txHash": "b91ec92c89383d8571e2db650b6011c7a34e9041ba53eeb9c44a0e5dfaed3887"
+        },
+        {
+          "bidder": "GDKMXFPK4MBK2WOUUWAUK5X6JVFIQ7UWTTZBPU2YEKGVS5O6WBW3F6GD",
+          "notional": "10853600000",
+          "premium": "146523600",
+          "txHash": "4a584d71b0f5f742be25358a6596866cc2dec97cbbb0697622f831fbe190c8dc"
+        },
+        {
+          "bidder": "GDHIENTJAHPJKBXLSVASRAHS6EUNZRGNHNHZCNIMOQNIGR73W3C6XZHS",
+          "notional": "13083461769",
+          "premium": "167468310",
+          "txHash": "f5f86f1e753271df6cbcd1aa499208924dd9881eb7d7618b44366377453b99ac"
+        },
+        {
+          "bidder": "GAB5WOCNJPEISZSK3MDR64KNNY3D2W5ANHWMEYHUKLNELVPWJDP4KG2S",
+          "notional": "19166316908",
+          "premium": "235745697",
+          "txHash": "e54506ab5de1e5684d8c0c8f52074c969c5ec595acd84b847db3b968c95a2df2"
+        }
+      ],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "upgraded",
+          "mint",
+          "burn"
+        ],
+        "complete": false
+      }
     }
   ]
 }
