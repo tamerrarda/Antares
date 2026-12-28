@@ -312,6 +312,50 @@
       }
     },
     {
+      "vault": "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6",
+      "round": 230,
+      "outcome": "Lapsed",
+      "openedAt": 1798492851,
+      "expiry": 1798752051,
+      "closedAt": 1798495836,
+      "txHashes": [
+        "08c1f2729e4305acc7962d3c94ef1ba21fe28f9b0e0c187cd2c083e10c763c2c",
+        "efdc07ca9e496e49eaf15f562fd82ac7130eccf07415dcbd7599ba0573642a73"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 230,
+          "strike": "1126015",
+          "expiry": 1798752051,
+          "openedAt": 1798492851,
+          "auctionEnd": 1798495551,
+          "notionalOffered": "75529703142",
+          "openTwap": "1103937",
+          "premiumStartBps": 325,
+          "premiumFloorBps": 72
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 230,
+          "notionalOffered": "75529703142",
+          "pps": "11410732",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded"
+        ],
+        "complete": false
+      }
+    },
+    {
       "vault": "CCYAHS4DJLGNDU7GTSDUJL4ZZ2X6VZI7IPHJM2W2SNVA6RDALEALBVEA",
       "round": 170,
       "outcome": "Lapsed",
@@ -627,6 +671,51 @@
       }
     },
     {
+      "vault": "CCYAHS4DJLGNDU7GTSDUJL4ZZ2X6VZI7IPHJM2W2SNVA6RDALEALBVEA",
+      "round": 177,
+      "outcome": "Lapsed",
+      "openedAt": 1798492846,
+      "expiry": 1798752046,
+      "closedAt": 1798495831,
+      "txHashes": [
+        "b990b58150dadb0bfb94106132a588ae9305562cbc1b1c7183195427bc5fd09d",
+        "c39f88fabb4bc2bda350b8bcc51c6870ad7ca819ffbb1347e71526d566e4e485"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 177,
+          "strike": "1137055",
+          "expiry": 1798752046,
+          "openedAt": 1798492846,
+          "auctionEnd": 1798495546,
+          "notionalOffered": "117450653986",
+          "openTwap": "1103937",
+          "premiumStartBps": 280,
+          "premiumFloorBps": 55
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 177,
+          "notionalOffered": "117450653986",
+          "pps": "11048423",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded",
+          "position_restored"
+        ],
+        "complete": false
+      }
+    },
+    {
       "vault": "CD7QODWTVHCRIIBK62LWPA2UEVRX7N7MX6RYIL3I3CYAU2CE462Y7K2R",
       "round": 120,
       "outcome": "Lapsed",
@@ -785,6 +874,50 @@
         {
           "name": "epoch_lapsed",
           "round": 123,
+          "notionalOffered": "139641212462",
+          "pps": "11768161",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "upgraded",
+          "mint",
+          "burn"
+        ],
+        "complete": false
+      }
+    },
+    {
+      "vault": "CD7QODWTVHCRIIBK62LWPA2UEVRX7N7MX6RYIL3I3CYAU2CE462Y7K2R",
+      "round": 124,
+      "outcome": "Lapsed",
+      "openedAt": 1798492856,
+      "expiry": 1799097656,
+      "closedAt": 1798495841,
+      "txHashes": [
+        "8b6ae39726968d0a5b8f274783db09b5abb17447d7456f50f2e80334622815bb",
+        "cbf404529dba672a31a2e737a77138125b223d50c6a88eaf87c67af613148176"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 124,
+          "strike": "1137055",
+          "expiry": 1799097656,
+          "openedAt": 1798492856,
+          "auctionEnd": 1798495556,
+          "notionalOffered": "139641212462",
+          "openTwap": "1103937",
+          "premiumStartBps": 500,
+          "premiumFloorBps": 112
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 124,
           "notionalOffered": "139641212462",
           "pps": "11768161",
           "wclaims": "0"

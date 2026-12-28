@@ -1,5 +1,5 @@
 {
-  "cursor": "0027893385930997759-4294967295",
+  "cursor": "0027893897032105983-4294967295",
   "rounds": {
     "1": [
       {
@@ -365,24 +365,6 @@
         },
         "txHash": "319628c9ce618479da35275cc932b6772089faefadbf2aede10f4967590ee490",
         "ledger": 6456983
-      }
-    ],
-    "230": [
-      {
-        "event": {
-          "name": "epoch_opened",
-          "round": 230,
-          "strike": "1126015",
-          "expiry": 1798752051,
-          "openedAt": 1798492851,
-          "auctionEnd": 1798495551,
-          "notionalOffered": "75529703142",
-          "openTwap": "1103937",
-          "premiumStartBps": 325,
-          "premiumFloorBps": 72
-        },
-        "txHash": "08c1f2729e4305acc7962d3c94ef1ba21fe28f9b0e0c187cd2c083e10c763c2c",
-        "ledger": 6493838
       }
     ]
   },
