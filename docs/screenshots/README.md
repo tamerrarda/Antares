@@ -1,15 +1,15 @@
 # Screenshots
 
-The images the root `README.md` shows. Three, in this order:
+The images the root `README.md` shows. Two, in this order:
 
-| File | What it should show |
+| File | What it shows |
 |---|---|
-| `vault.png` | The vault page mid-round: the phase, the clock, the auction curve, the action panel |
-| `rounds.png` | The round history — what each round sold, how it ended, at what price |
-| `claims.png` | A position: shares, pending deposit, queued withdrawal, and what is claimable |
+| `vault.png` | The vault page mid-round: the phase, the premium, the time to expiry, the deposit panel |
+| `positions.png` | A position across the vaults, with a deposit waiting for the round to end |
 
-**Take them at 1600×1000 or wider, in the dark theme**, with a real deployment behind them rather
-than a mock. A screenshot of a state nobody waited for is a claim about a chain that did not make
-it — the same reason the mock app draft was deleted rather than screenshotted.
+Both were taken on testnet on 22 December 2026 and are cropped from the full captures in
+[`docs/discovery/screenshots/after/`](../discovery/screenshots/after/).
 
-Nothing here is committed yet; the README leaves the block commented out until it is.
+**Take replacements at 1440 pixels wide or more, in the dark theme**, with a real deployment behind
+them rather than a mock. A screenshot of a state nobody waited for is a claim about a chain that did
+not make it.

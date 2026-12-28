@@ -30,25 +30,16 @@ already inside.
 It is **pre-alpha, on testnet, and unaudited.** What separates this codebase from a mainnet
 deployment is an audit and a proven counterparty — not a rewrite. [Where this stands](#where-this-stands).
 
-<!-- ────────────────────────────────────────────────────────────────────────────────────────────
-     Screenshots. Drop the three files into docs/screenshots/ (see that folder's README for what
-     each should show), then delete this comment and the two lines around the table.
-     ────────────────────────────────────────────────────────────────────────────────────────────
-
 <table>
   <tr>
-    <td width="33%"><img src="docs/screenshots/vault.png"  alt="The vault mid-round" /></td>
-    <td width="33%"><img src="docs/screenshots/rounds.png" alt="Round history" /></td>
-    <td width="33%"><img src="docs/screenshots/claims.png" alt="A position and what is claimable" /></td>
+    <td width="50%"><img src="docs/screenshots/vault.png" alt="The vault page while a sold round runs to expiry" /></td>
+    <td width="50%"><img src="docs/screenshots/positions.png" alt="The positions page, with a deposit waiting for the round to end" /></td>
   </tr>
   <tr>
     <td align="center"><sub>A round in flight</sub></td>
-    <td align="center"><sub>Every round, and how it ended</sub></td>
-    <td align="center"><sub>Your position, and what you can claim</sub></td>
+    <td align="center"><sub>Your position across the vaults</sub></td>
   </tr>
 </table>
-
-     ──────────────────────────────────────────────────────────────────────────────────────────── -->
 
 ---
 
