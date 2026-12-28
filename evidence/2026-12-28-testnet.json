@@ -1,0 +1,96 @@
+{
+  "_what": "Closed-epoch evidence written by the keeper (08-OFFCHAIN §1). Carries the tx hashes and event log that a testnet reset destroys (09-DEPLOYMENT §3), the fill index the Claims page needs for rounds older than the ~7-day RPC event window, and σ_realized with the series it was computed from so the Phase-2 clearing gate can be recomputed rather than trusted (D-67).",
+  "network": "testnet",
+  "date": "2026-12-28",
+  "epochs": [
+    {
+      "vault": "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6",
+      "round": 223,
+      "outcome": "Lapsed",
+      "openedAt": 1798417840,
+      "expiry": 1798677040,
+      "closedAt": 1798420850,
+      "txHashes": [
+        "4ec1295cebc695facbf0969da80c6a9f34df7fbddfcfac634577a373d918ea49",
+        "afaa5e68b5afd23ac11f9be2b168ecdadc53042f0755ae1f3fb437f27ec9631b"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 223,
+          "strike": "1152858",
+          "expiry": 1798677040,
+          "openedAt": 1798417840,
+          "auctionEnd": 1798420540,
+          "notionalOffered": "75529703142",
+          "openTwap": "1130253",
+          "premiumStartBps": 325,
+          "premiumFloorBps": 72
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 223,
+          "notionalOffered": "75529703142",
+          "pps": "11410732",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded"
+        ],
+        "complete": false
+      }
+    },
+    {
+      "vault": "CCYAHS4DJLGNDU7GTSDUJL4ZZ2X6VZI7IPHJM2W2SNVA6RDALEALBVEA",
+      "round": 170,
+      "outcome": "Lapsed",
+      "openedAt": 1798417835,
+      "expiry": 1798677035,
+      "closedAt": 1798420845,
+      "txHashes": [
+        "27d93f53083eadf8779dae98489587123fd2befb3c3ace75e3d874844a20b176",
+        "da50583f4d359b548c806a15446d98eb55bf3d0bc8ae755141974078dd73675d"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 170,
+          "strike": "1164160",
+          "expiry": 1798677035,
+          "openedAt": 1798417835,
+          "auctionEnd": 1798420535,
+          "notionalOffered": "117450653986",
+          "openTwap": "1130253",
+          "premiumStartBps": 280,
+          "premiumFloorBps": 55
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 170,
+          "notionalOffered": "117450653986",
+          "pps": "11048423",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded",
+          "position_restored"
+        ],
+        "complete": false
+      }
+    }
+  ]
+}
