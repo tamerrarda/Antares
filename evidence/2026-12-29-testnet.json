@@ -136,6 +136,50 @@
       }
     },
     {
+      "vault": "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6",
+      "round": 234,
+      "outcome": "Lapsed",
+      "openedAt": 1798538176,
+      "expiry": 1798797376,
+      "closedAt": 1798541131,
+      "txHashes": [
+        "fce141e8b8599de56387970fd2ccbd8c7f1ef11953b233a7356b2d1493cf6c07",
+        "8e3f70d27f9ed375df962c1e5f53b12c3dd6e0f9e58873283cc1f6c1435f1e1e"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 234,
+          "strike": "1125787",
+          "expiry": 1798797376,
+          "openedAt": 1798538176,
+          "auctionEnd": 1798540876,
+          "notionalOffered": "75529703142",
+          "openTwap": "1103713",
+          "premiumStartBps": 325,
+          "premiumFloorBps": 72
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 234,
+          "notionalOffered": "75529703142",
+          "pps": "11410732",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded"
+        ],
+        "complete": false
+      }
+    },
+    {
       "vault": "CCYAHS4DJLGNDU7GTSDUJL4ZZ2X6VZI7IPHJM2W2SNVA6RDALEALBVEA",
       "round": 178,
       "outcome": "Lapsed",
@@ -252,6 +296,51 @@
         {
           "name": "epoch_lapsed",
           "round": 180,
+          "notionalOffered": "117450653986",
+          "pps": "11048423",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded",
+          "position_restored"
+        ],
+        "complete": false
+      }
+    },
+    {
+      "vault": "CCYAHS4DJLGNDU7GTSDUJL4ZZ2X6VZI7IPHJM2W2SNVA6RDALEALBVEA",
+      "round": 181,
+      "outcome": "Lapsed",
+      "openedAt": 1798538171,
+      "expiry": 1798797371,
+      "closedAt": 1798541126,
+      "txHashes": [
+        "3f2ea5955fda7b9a8210c65d6969b30b53344ffdc1c2a8f24bf27430138c3783",
+        "65e7bb2033d67a3cc0ae40c5d1354eb3e6c64439ccf47d6b27e17e7246d2b462"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 181,
+          "strike": "1136824",
+          "expiry": 1798797371,
+          "openedAt": 1798538171,
+          "auctionEnd": 1798540871,
+          "notionalOffered": "117450653986",
+          "openTwap": "1103713",
+          "premiumStartBps": 280,
+          "premiumFloorBps": 55
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 181,
           "notionalOffered": "117450653986",
           "pps": "11048423",
           "wclaims": "0"
