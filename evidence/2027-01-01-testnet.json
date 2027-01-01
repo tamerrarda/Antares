@@ -801,6 +801,50 @@
         ],
         "complete": false
       }
+    },
+    {
+      "vault": "CD7QODWTVHCRIIBK62LWPA2UEVRX7N7MX6RYIL3I3CYAU2CE462Y7K2R",
+      "round": 143,
+      "outcome": "Lapsed",
+      "openedAt": 1798834248,
+      "expiry": 1799439048,
+      "closedAt": 1798837233,
+      "txHashes": [
+        "782f549a05f96025b2ced440847ee2616fc9769982b0969d26998e40b115956a",
+        "05528c5f55b4d5a4b1933ac554f9c020e6a8883416cea40021886eba170bdfb9"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 143,
+          "strike": "1111780",
+          "expiry": 1799439048,
+          "openedAt": 1798834248,
+          "auctionEnd": 1798836948,
+          "notionalOffered": "139641212462",
+          "openTwap": "1079399",
+          "premiumStartBps": 500,
+          "premiumFloorBps": 112
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 143,
+          "notionalOffered": "139641212462",
+          "pps": "11768161",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "upgraded",
+          "mint",
+          "burn"
+        ],
+        "complete": false
+      }
     }
   ]
 }
