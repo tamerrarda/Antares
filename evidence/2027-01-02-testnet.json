@@ -1,0 +1,140 @@
+{
+  "_what": "Closed-epoch evidence written by the keeper (08-OFFCHAIN §1). Carries the tx hashes and event log that a testnet reset destroys (09-DEPLOYMENT §3), the fill index the Claims page needs for rounds older than the ~7-day RPC event window, and σ_realized with the series it was computed from so the Phase-2 clearing gate can be recomputed rather than trusted (D-67).",
+  "network": "testnet",
+  "date": "2027-01-02",
+  "epochs": [
+    {
+      "vault": "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6",
+      "round": 263,
+      "outcome": "Lapsed",
+      "openedAt": 1798853438,
+      "expiry": 1799112638,
+      "closedAt": 1798856438,
+      "txHashes": [
+        "ae7dc06a137cb10631f35c71d09fec063f12ad6becbde817ca3cade5267a17de",
+        "122d0e04986953264213a5767f3d2a23a49fbfbbd738d604ac352bcb30e55f04"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 263,
+          "strike": "1046244",
+          "expiry": 1799112638,
+          "openedAt": 1798853438,
+          "auctionEnd": 1798856138,
+          "notionalOffered": "75529703142",
+          "openTwap": "1025730",
+          "premiumStartBps": 325,
+          "premiumFloorBps": 72
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 263,
+          "notionalOffered": "75529703142",
+          "pps": "11410732",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded"
+        ],
+        "complete": false
+      }
+    },
+    {
+      "vault": "CCYAHS4DJLGNDU7GTSDUJL4ZZ2X6VZI7IPHJM2W2SNVA6RDALEALBVEA",
+      "round": 210,
+      "outcome": "Lapsed",
+      "openedAt": 1798853433,
+      "expiry": 1799112633,
+      "closedAt": 1798856433,
+      "txHashes": [
+        "242aa4d3a671e601ea7afb5d7c64866f0618e8acfd2b1c4b38f6c9f8b02d98f6",
+        "00062198f14466738b6c1068ca59ab66c6be759c8dfd8e99ce044b2ff100ab12"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 210,
+          "strike": "1056501",
+          "expiry": 1799112633,
+          "openedAt": 1798853433,
+          "auctionEnd": 1798856133,
+          "notionalOffered": "117450653986",
+          "openTwap": "1025730",
+          "premiumStartBps": 280,
+          "premiumFloorBps": 55
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 210,
+          "notionalOffered": "117450653986",
+          "pps": "11048423",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "mint",
+          "burn",
+          "upgraded",
+          "position_restored"
+        ],
+        "complete": false
+      }
+    },
+    {
+      "vault": "CD7QODWTVHCRIIBK62LWPA2UEVRX7N7MX6RYIL3I3CYAU2CE462Y7K2R",
+      "round": 144,
+      "outcome": "Lapsed",
+      "openedAt": 1798853443,
+      "expiry": 1799458243,
+      "closedAt": 1798856443,
+      "txHashes": [
+        "cf01cf825de33b2be9e48920a30d16e10bf734850386824d624807e9c27fd9d8",
+        "90dfe8b4fe3fdda43e65d6a0ebfe1393fb880046f00b1e335efa389061512e32"
+      ],
+      "events": [
+        {
+          "name": "epoch_opened",
+          "round": 144,
+          "strike": "1056501",
+          "expiry": 1799458243,
+          "openedAt": 1798853443,
+          "auctionEnd": 1798856143,
+          "notionalOffered": "139641212462",
+          "openTwap": "1025730",
+          "premiumStartBps": 500,
+          "premiumFloorBps": 112
+        },
+        {
+          "name": "epoch_lapsed",
+          "round": 144,
+          "notionalOffered": "139641212462",
+          "pps": "11768161",
+          "wclaims": "0"
+        }
+      ],
+      "fills": [],
+      "sigmaRealized": null,
+      "historyGaps": {
+        "missedLedgers": 0,
+        "skipped": [
+          "upgraded",
+          "mint",
+          "burn"
+        ],
+        "complete": false
+      }
+    }
+  ]
+}

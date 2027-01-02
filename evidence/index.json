@@ -1,9 +1,8 @@
 {
   "_what": "One row per closed round, derived from the dated evidence files beside it and rebuilt on every keeper pass. Fills are labelled self or outside against deployments/self-addresses.json on main; every row carries its transaction hashes so the label can be checked on an explorer.",
   "network": "testnet",
-  "generatedAt": 1798856444,
+  "generatedAt": 1798857027,
   "passes": [
-    1798688430,
     1798689038,
     1798689639,
     1798690227,
@@ -290,9 +289,46 @@
     1798854631,
     1798855225,
     1798855848,
-    1798856444
+    1798856444,
+    1798857027
   ],
   "rounds": [
+    {
+      "vault": "CD7QODWTVHCRIIBK62LWPA2UEVRX7N7MX6RYIL3I3CYAU2CE462Y7K2R",
+      "round": 144,
+      "outcome": "Lapsed",
+      "openedAt": 1798853443,
+      "expiry": 1799458243,
+      "closedAt": 1798856443,
+      "closeDelay": null,
+      "closeTx": "90dfe8b4fe3fdda43e65d6a0ebfe1393fb880046f00b1e335efa389061512e32",
+      "fills": [],
+      "complete": false
+    },
+    {
+      "vault": "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6",
+      "round": 263,
+      "outcome": "Lapsed",
+      "openedAt": 1798853438,
+      "expiry": 1799112638,
+      "closedAt": 1798856438,
+      "closeDelay": null,
+      "closeTx": "122d0e04986953264213a5767f3d2a23a49fbfbbd738d604ac352bcb30e55f04",
+      "fills": [],
+      "complete": false
+    },
+    {
+      "vault": "CCYAHS4DJLGNDU7GTSDUJL4ZZ2X6VZI7IPHJM2W2SNVA6RDALEALBVEA",
+      "round": 210,
+      "outcome": "Lapsed",
+      "openedAt": 1798853433,
+      "expiry": 1799112633,
+      "closedAt": 1798856433,
+      "closeDelay": null,
+      "closeTx": "00062198f14466738b6c1068ca59ab66c6be759c8dfd8e99ce044b2ff100ab12",
+      "fills": [],
+      "complete": false
+    },
     {
       "vault": "CAQY7L34IXNMGXFRVCEBVMOQHK2G5IVELJRR35S4523CQ7JS2J5ENSK6",
       "round": 262,
